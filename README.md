@@ -1,1 +1,0 @@
-# Kevares_Platform
