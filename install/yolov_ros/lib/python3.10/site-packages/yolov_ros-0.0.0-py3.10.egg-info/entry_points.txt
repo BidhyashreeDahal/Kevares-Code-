@@ -1,0 +1,2 @@
+[console_scripts]
+yolov_node = yolov_ros.yolov_node:main

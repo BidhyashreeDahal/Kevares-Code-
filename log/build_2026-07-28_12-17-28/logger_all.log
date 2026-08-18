@@ -1,0 +1,184 @@
+[0.071s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--symlink-install']
+[0.071s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=True, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=24, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cargo_args=None, clean_build=False, cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, lookup_in_workspace=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x7dbd5f7dc070>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x7dbd5f79faf0>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x7dbd5f79faf0>>, mixin_verb=('build',))
+[0.096s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.096s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.096s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.096s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.096s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.096s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.096s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/user/bunker_ws'
+[0.096s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.096s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.096s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.096s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.096s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.096s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.096s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.096s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.096s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.106s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cargo', 'cmake', 'python']
+[0.106s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cargo'
+[0.106s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.106s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.106s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.106s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.106s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.106s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.106s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.107s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.107s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.107s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.107s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.107s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.107s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.107s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.107s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.107s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.107s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.107s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.107s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.107s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.107s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.107s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.107s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cargo', 'cmake', 'python']
+[0.107s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cargo'
+[0.107s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.107s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.107s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.107s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.107s] Level 1:colcon.colcon_core.package_identification:_identify(src/bunker_core) by extensions ['ignore', 'ignore_ament_install']
+[0.107s] Level 1:colcon.colcon_core.package_identification:_identify(src/bunker_core) by extension 'ignore'
+[0.107s] Level 1:colcon.colcon_core.package_identification:_identify(src/bunker_core) by extension 'ignore_ament_install'
+[0.107s] Level 1:colcon.colcon_core.package_identification:_identify(src/bunker_core) by extensions ['colcon_pkg']
+[0.107s] Level 1:colcon.colcon_core.package_identification:_identify(src/bunker_core) by extension 'colcon_pkg'
+[0.107s] Level 1:colcon.colcon_core.package_identification:_identify(src/bunker_core) by extensions ['colcon_meta']
+[0.107s] Level 1:colcon.colcon_core.package_identification:_identify(src/bunker_core) by extension 'colcon_meta'
+[0.107s] Level 1:colcon.colcon_core.package_identification:_identify(src/bunker_core) by extensions ['ros']
+[0.107s] Level 1:colcon.colcon_core.package_identification:_identify(src/bunker_core) by extension 'ros'
+[0.108s] DEBUG:colcon.colcon_core.package_identification:Package 'src/bunker_core' with type 'ros.ament_python' and name 'bunker_core'
+[0.109s] Level 1:colcon.colcon_core.package_identification:_identify(src/ugv_sdk) by extensions ['ignore', 'ignore_ament_install']
+[0.109s] Level 1:colcon.colcon_core.package_identification:_identify(src/ugv_sdk) by extension 'ignore'
+[0.109s] Level 1:colcon.colcon_core.package_identification:_identify(src/ugv_sdk) by extension 'ignore_ament_install'
+[0.109s] Level 1:colcon.colcon_core.package_identification:_identify(src/ugv_sdk) by extensions ['colcon_pkg']
+[0.109s] Level 1:colcon.colcon_core.package_identification:_identify(src/ugv_sdk) by extension 'colcon_pkg'
+[0.109s] Level 1:colcon.colcon_core.package_identification:_identify(src/ugv_sdk) by extensions ['colcon_meta']
+[0.109s] Level 1:colcon.colcon_core.package_identification:_identify(src/ugv_sdk) by extension 'colcon_meta'
+[0.109s] Level 1:colcon.colcon_core.package_identification:_identify(src/ugv_sdk) by extensions ['ros']
+[0.109s] Level 1:colcon.colcon_core.package_identification:_identify(src/ugv_sdk) by extension 'ros'
+[0.109s] DEBUG:colcon.colcon_core.package_identification:Package 'src/ugv_sdk' with type 'ros.catkin' and name 'ugv_sdk'
+[0.109s] Level 1:colcon.colcon_core.package_identification:_identify(src/yolov_ros) by extensions ['ignore', 'ignore_ament_install']
+[0.109s] Level 1:colcon.colcon_core.package_identification:_identify(src/yolov_ros) by extension 'ignore'
+[0.109s] Level 1:colcon.colcon_core.package_identification:_identify(src/yolov_ros) by extension 'ignore_ament_install'
+[0.109s] Level 1:colcon.colcon_core.package_identification:_identify(src/yolov_ros) by extensions ['colcon_pkg']
+[0.109s] Level 1:colcon.colcon_core.package_identification:_identify(src/yolov_ros) by extension 'colcon_pkg'
+[0.109s] Level 1:colcon.colcon_core.package_identification:_identify(src/yolov_ros) by extensions ['colcon_meta']
+[0.109s] Level 1:colcon.colcon_core.package_identification:_identify(src/yolov_ros) by extension 'colcon_meta'
+[0.109s] Level 1:colcon.colcon_core.package_identification:_identify(src/yolov_ros) by extensions ['ros']
+[0.109s] Level 1:colcon.colcon_core.package_identification:_identify(src/yolov_ros) by extension 'ros'
+[0.110s] DEBUG:colcon.colcon_core.package_identification:Package 'src/yolov_ros' with type 'ros.ament_python' and name 'yolov_ros'
+[0.110s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.110s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.110s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.110s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.110s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.121s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.121s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.122s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 3 installed packages in /home/user/ros2_ws/install
+[0.122s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 3 installed packages in /home/user/abd_ws_2/install
+[0.122s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 3 installed packages in /home/user/ros2_ws/src/install
+[0.123s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 418 installed packages in /opt/ros/humble
+[0.124s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.154s] Level 5:colcon.colcon_core.verb:set package 'bunker_core' build argument 'cargo_args' from command line to 'None'
+[0.154s] Level 5:colcon.colcon_core.verb:set package 'bunker_core' build argument 'clean_build' from command line to 'False'
+[0.154s] Level 5:colcon.colcon_core.verb:set package 'bunker_core' build argument 'cmake_args' from command line to 'None'
+[0.154s] Level 5:colcon.colcon_core.verb:set package 'bunker_core' build argument 'cmake_target' from command line to 'None'
+[0.154s] Level 5:colcon.colcon_core.verb:set package 'bunker_core' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.154s] Level 5:colcon.colcon_core.verb:set package 'bunker_core' build argument 'cmake_clean_cache' from command line to 'False'
+[0.154s] Level 5:colcon.colcon_core.verb:set package 'bunker_core' build argument 'cmake_clean_first' from command line to 'False'
+[0.154s] Level 5:colcon.colcon_core.verb:set package 'bunker_core' build argument 'cmake_force_configure' from command line to 'False'
+[0.154s] Level 5:colcon.colcon_core.verb:set package 'bunker_core' build argument 'lookup_in_workspace' from command line to 'False'
+[0.154s] Level 5:colcon.colcon_core.verb:set package 'bunker_core' build argument 'ament_cmake_args' from command line to 'None'
+[0.154s] Level 5:colcon.colcon_core.verb:set package 'bunker_core' build argument 'catkin_cmake_args' from command line to 'None'
+[0.154s] Level 5:colcon.colcon_core.verb:set package 'bunker_core' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.154s] DEBUG:colcon.colcon_core.verb:Building package 'bunker_core' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/user/bunker_ws/build/bunker_core', 'cargo_args': None, 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'clean_build': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/user/bunker_ws/install/bunker_core', 'lookup_in_workspace': False, 'merge_install': False, 'path': '/home/user/bunker_ws/src/bunker_core', 'symlink_install': True, 'test_result_base': None}
+[0.154s] Level 5:colcon.colcon_core.verb:set package 'ugv_sdk' build argument 'cargo_args' from command line to 'None'
+[0.154s] Level 5:colcon.colcon_core.verb:set package 'ugv_sdk' build argument 'clean_build' from command line to 'False'
+[0.154s] Level 5:colcon.colcon_core.verb:set package 'ugv_sdk' build argument 'cmake_args' from command line to 'None'
+[0.154s] Level 5:colcon.colcon_core.verb:set package 'ugv_sdk' build argument 'cmake_target' from command line to 'None'
+[0.154s] Level 5:colcon.colcon_core.verb:set package 'ugv_sdk' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.154s] Level 5:colcon.colcon_core.verb:set package 'ugv_sdk' build argument 'cmake_clean_cache' from command line to 'False'
+[0.154s] Level 5:colcon.colcon_core.verb:set package 'ugv_sdk' build argument 'cmake_clean_first' from command line to 'False'
+[0.154s] Level 5:colcon.colcon_core.verb:set package 'ugv_sdk' build argument 'cmake_force_configure' from command line to 'False'
+[0.154s] Level 5:colcon.colcon_core.verb:set package 'ugv_sdk' build argument 'lookup_in_workspace' from command line to 'False'
+[0.154s] Level 5:colcon.colcon_core.verb:set package 'ugv_sdk' build argument 'ament_cmake_args' from command line to 'None'
+[0.155s] Level 5:colcon.colcon_core.verb:set package 'ugv_sdk' build argument 'catkin_cmake_args' from command line to 'None'
+[0.155s] Level 5:colcon.colcon_core.verb:set package 'ugv_sdk' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.155s] DEBUG:colcon.colcon_core.verb:Building package 'ugv_sdk' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/user/bunker_ws/build/ugv_sdk', 'cargo_args': None, 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'clean_build': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/user/bunker_ws/install/ugv_sdk', 'lookup_in_workspace': False, 'merge_install': False, 'path': '/home/user/bunker_ws/src/ugv_sdk', 'symlink_install': True, 'test_result_base': None}
+[0.155s] Level 5:colcon.colcon_core.verb:set package 'yolov_ros' build argument 'cargo_args' from command line to 'None'
+[0.155s] Level 5:colcon.colcon_core.verb:set package 'yolov_ros' build argument 'clean_build' from command line to 'False'
+[0.155s] Level 5:colcon.colcon_core.verb:set package 'yolov_ros' build argument 'cmake_args' from command line to 'None'
+[0.155s] Level 5:colcon.colcon_core.verb:set package 'yolov_ros' build argument 'cmake_target' from command line to 'None'
+[0.155s] Level 5:colcon.colcon_core.verb:set package 'yolov_ros' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.155s] Level 5:colcon.colcon_core.verb:set package 'yolov_ros' build argument 'cmake_clean_cache' from command line to 'False'
+[0.155s] Level 5:colcon.colcon_core.verb:set package 'yolov_ros' build argument 'cmake_clean_first' from command line to 'False'
+[0.155s] Level 5:colcon.colcon_core.verb:set package 'yolov_ros' build argument 'cmake_force_configure' from command line to 'False'
+[0.155s] Level 5:colcon.colcon_core.verb:set package 'yolov_ros' build argument 'lookup_in_workspace' from command line to 'False'
+[0.155s] Level 5:colcon.colcon_core.verb:set package 'yolov_ros' build argument 'ament_cmake_args' from command line to 'None'
+[0.155s] Level 5:colcon.colcon_core.verb:set package 'yolov_ros' build argument 'catkin_cmake_args' from command line to 'None'
+[0.155s] Level 5:colcon.colcon_core.verb:set package 'yolov_ros' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.155s] DEBUG:colcon.colcon_core.verb:Building package 'yolov_ros' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/user/bunker_ws/build/yolov_ros', 'cargo_args': None, 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'clean_build': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/user/bunker_ws/install/yolov_ros', 'lookup_in_workspace': False, 'merge_install': False, 'path': '/home/user/bunker_ws/src/yolov_ros', 'symlink_install': True, 'test_result_base': None}
+[0.155s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.156s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.156s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/user/bunker_ws/src/bunker_core' with build type 'ament_python'
+[0.156s] Level 1:colcon.colcon_core.shell:create_environment_hook('bunker_core', 'ament_prefix_path')
+[0.157s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.157s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/user/bunker_ws/install/bunker_core/share/bunker_core/hook/ament_prefix_path.ps1'
+[0.158s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/user/bunker_ws/install/bunker_core/share/bunker_core/hook/ament_prefix_path.dsv'
+[0.158s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/user/bunker_ws/install/bunker_core/share/bunker_core/hook/ament_prefix_path.sh'
+[0.158s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.158s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.160s] INFO:colcon.colcon_ros.task.catkin.build:Building ROS package in '/home/user/bunker_ws/src/ugv_sdk' with build type 'catkin'
+[0.161s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/user/bunker_ws/src/ugv_sdk'
+[0.161s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.161s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.163s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/user/bunker_ws/src/yolov_ros' with build type 'ament_python'
+[0.163s] Level 1:colcon.colcon_core.shell:create_environment_hook('yolov_ros', 'ament_prefix_path')
+[0.163s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/user/bunker_ws/install/yolov_ros/share/yolov_ros/hook/ament_prefix_path.ps1'
+[0.163s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/user/bunker_ws/install/yolov_ros/share/yolov_ros/hook/ament_prefix_path.dsv'
+[0.163s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/user/bunker_ws/install/yolov_ros/share/yolov_ros/hook/ament_prefix_path.sh'
+[0.164s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.164s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.289s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/user/bunker_ws/src/bunker_core'
+[0.289s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.289s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.294s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/user/bunker_ws/build/ugv_sdk': /usr/bin/cmake /home/user/bunker_ws/src/ugv_sdk -DCATKIN_INSTALL_INTO_PREFIX_ROOT=0 -DCATKIN_SYMLINK_INSTALL=ON -DCMAKE_INSTALL_PREFIX=/home/user/bunker_ws/install/ugv_sdk
+[0.419s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/user/bunker_ws/src/yolov_ros'
+[0.419s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.419s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.756s] DEBUG:colcon.colcon_core.task.python.build:Available setuptools commands: build_py, dist_info, extract_messages, init_catalog, alias, bdist_wheel, bdist, test, symlink_data, bdist_dumb, install_data, build_clib, update_catalog, build, bdist_egg, install_scripts, develop, sdist, upload, rotate, upload_docs, install_headers, register, clean, check, install_egg_info, install_lib, build_scripts, bdist_rpm, setopt, editable_wheel, compile_catalog, egg_info, easy_install, saveopts, install, build_ext
+[0.766s] DEBUG:colcon.colcon_core.task.python.build:Available setuptools commands: build_py, dist_info, extract_messages, init_catalog, alias, bdist_wheel, bdist, test, symlink_data, bdist_dumb, install_data, build_clib, update_catalog, build, bdist_egg, install_scripts, develop, sdist, upload, rotate, upload_docs, install_headers, register, clean, check, install_egg_info, install_lib, build_scripts, bdist_rpm, setopt, editable_wheel, compile_catalog, egg_info, easy_install, saveopts, install, build_ext
+[0.788s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/user/bunker_ws/build/ugv_sdk' returned '0': /usr/bin/cmake /home/user/bunker_ws/src/ugv_sdk -DCATKIN_INSTALL_INTO_PREFIX_ROOT=0 -DCATKIN_SYMLINK_INSTALL=ON -DCMAKE_INSTALL_PREFIX=/home/user/bunker_ws/install/ugv_sdk
+[0.789s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/user/bunker_ws/build/ugv_sdk': /usr/bin/cmake --build /home/user/bunker_ws/build/ugv_sdk -- -j24 -l24
+[0.969s] DEBUG:colcon.colcon_core.task.python.build:Available setuptools 'develop' options: --quiet, --upgrade, --no-deps, --site-dirs, --dry-run, --no-user-cfg, --local-snapshots-ok, --index-url, --help, --multi-version, --find-links, --zip-ok, --no-find-links, --exclude-scripts, --user, --record, --script-dir, --always-unzip, --editable, --allow-hosts, --prefix, --install-dir, --always-copy, --verbose, --optimize, --version, --egg-path, --build-directory, --uninstall
+[0.971s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/user/bunker_ws/build/bunker_core': PYTHONPATH=/home/user/bunker_ws/build/bunker_core/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/user/bunker_ws/install/bunker_core/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/user/bunker_ws/build/bunker_core/build --no-deps symlink_data
+[0.983s] DEBUG:colcon.colcon_core.task.python.build:Available setuptools 'develop' options: --quiet, --upgrade, --no-deps, --site-dirs, --dry-run, --no-user-cfg, --local-snapshots-ok, --index-url, --help, --multi-version, --find-links, --zip-ok, --no-find-links, --exclude-scripts, --user, --record, --script-dir, --always-unzip, --editable, --allow-hosts, --prefix, --install-dir, --always-copy, --verbose, --optimize, --version, --egg-path, --build-directory, --uninstall
+[0.985s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/user/bunker_ws/build/yolov_ros': PYTHONPATH=/home/user/bunker_ws/build/yolov_ros/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/user/bunker_ws/install/yolov_ros/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/user/bunker_ws/build/yolov_ros/build --no-deps symlink_data
+[1.569s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/user/bunker_ws/build/bunker_core' returned '1': PYTHONPATH=/home/user/bunker_ws/build/bunker_core/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/user/bunker_ws/install/bunker_core/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/user/bunker_ws/build/bunker_core/build --no-deps symlink_data
+[3.671s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[3.671s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[3.671s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '1'
+[3.671s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[3.675s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[3.675s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[3.675s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[3.682s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[3.682s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/user/bunker_ws/install/local_setup.ps1'
+[3.683s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/user/bunker_ws/install/_local_setup_util_ps1.py'
+[3.684s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/user/bunker_ws/install/setup.ps1'
+[3.685s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/user/bunker_ws/install/local_setup.sh'
+[3.685s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/user/bunker_ws/install/_local_setup_util_sh.py'
+[3.685s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/user/bunker_ws/install/setup.sh'
+[3.686s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/user/bunker_ws/install/local_setup.bash'
+[3.686s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/user/bunker_ws/install/setup.bash'
+[3.686s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/user/bunker_ws/install/local_setup.zsh'
+[3.687s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/user/bunker_ws/install/setup.zsh'

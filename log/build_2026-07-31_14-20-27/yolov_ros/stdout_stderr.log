@@ -1,0 +1,23 @@
+running egg_info
+writing ../../build/yolov_ros/yolov_ros.egg-info/PKG-INFO
+writing dependency_links to ../../build/yolov_ros/yolov_ros.egg-info/dependency_links.txt
+writing entry points to ../../build/yolov_ros/yolov_ros.egg-info/entry_points.txt
+writing requirements to ../../build/yolov_ros/yolov_ros.egg-info/requires.txt
+writing top-level names to ../../build/yolov_ros/yolov_ros.egg-info/top_level.txt
+reading manifest file '../../build/yolov_ros/yolov_ros.egg-info/SOURCES.txt'
+writing manifest file '../../build/yolov_ros/yolov_ros.egg-info/SOURCES.txt'
+running build
+running build_py
+copying yolov_ros/__init__.py -> /home/user/bunker_ws/build/yolov_ros/build/lib/yolov_ros
+copying yolov_ros/yolov_node.py -> /home/user/bunker_ws/build/yolov_ros/build/lib/yolov_ros
+running install
+running install_lib
+running install_data
+copying resource/yolov_ros -> /home/user/bunker_ws/install/yolov_ros/share/ament_index/resource_index/packages
+copying package.xml -> /home/user/bunker_ws/install/yolov_ros/share/yolov_ros
+running install_egg_info
+removing '/home/user/bunker_ws/install/yolov_ros/lib/python3.10/site-packages/yolov_ros-0.0.0-py3.10.egg-info' (and everything under it)
+Copying ../../build/yolov_ros/yolov_ros.egg-info to /home/user/bunker_ws/install/yolov_ros/lib/python3.10/site-packages/yolov_ros-0.0.0-py3.10.egg-info
+running install_scripts
+Installing yolov_node script to /home/user/bunker_ws/install/yolov_ros/lib/yolov_ros
+writing list of installed files to '/home/user/bunker_ws/build/yolov_ros/install.log'

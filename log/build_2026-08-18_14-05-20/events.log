@@ -1,0 +1,133 @@
+[0.000000] (-) TimerEvent: {}
+[0.000403] (-) JobUnselected: {'identifier': 'bunker_base'}
+[0.000552] (-) JobUnselected: {'identifier': 'bunker_msgs'}
+[0.000569] (-) JobUnselected: {'identifier': 'ugv_sdk'}
+[0.000583] (-) JobUnselected: {'identifier': 'yolov_ros'}
+[0.000599] (bunker_core) JobQueued: {'identifier': 'bunker_core', 'dependencies': OrderedDict()}
+[0.000616] (bunker_core) JobStarted: {'identifier': 'bunker_core'}
+[0.099879] (-) TimerEvent: {}
+[0.200094] (-) TimerEvent: {}
+[0.300320] (-) TimerEvent: {}
+[0.400527] (-) TimerEvent: {}
+[0.500727] (-) TimerEvent: {}
+[0.501309] (bunker_core) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/bunker_core', 'build', '--build-base', '/home/user/bunker_ws/build/bunker_core/build', 'install', '--record', '/home/user/bunker_ws/build/bunker_core/install.log', '--install-scripts', '$base/lib/bunker_core', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/user/bunker_ws/src/bunker_core', 'env': {'LESSOPEN': '| /usr/bin/lesspipe %s', 'LANGUAGE': 'en_CA:en', 'USER': 'user', 'ROS_PACKAGE_PATH': '/home/user/bunker_ws/install/ugv_sdk/share:/home/user/abd_ws_2/install/ugv_sdk/share', 'XDG_SESSION_TYPE': 'x11', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/user/bunker_ws/install/bunker_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib', 'HOME': '/home/user', 'DESKTOP_SESSION': 'ubuntu', 'NVM_BIN': '/home/user/.nvm/versions/node/v18.20.8/bin', 'NVM_INC': '/home/user/.nvm/versions/node/v18.20.8/include/node', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'SYSTEMD_EXEC_PID': '7140', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'NVM_DIR': '/home/user/.nvm', 'COLCON_PREFIX_PATH': '/home/user/bunker_ws/install:/home/user/ros2_ws/install:/home/user/abd_ws_2/install:/home/user/ros2_ws/src/install', 'ROS_DISTRO': 'humble', 'GTK_IM_MODULE': 'ibus', 'LOGNAME': 'user', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'PKG_CONFIG_PATH': '/home/user/bunker_ws/install/ugv_sdk/lib/x86_64-linux-gnu/pkgconfig:/home/user/bunker_ws/install/ugv_sdk/lib/pkgconfig:/home/user/abd_ws_2/install/ugv_sdk/lib/x86_64-linux-gnu/pkgconfig:/home/user/abd_ws_2/install/ugv_sdk/lib/pkgconfig', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'user', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'ROS_LOCALHOST_ONLY': '0', 'WINDOWPATH': '2', 'PATH': '/home/user/.local/bin:/home/user/.nvm/versions/node/v18.20.8/bin:/opt/ros/humble/bin:/home/user/.local/bin:/home/user/.cargo/bin:/home/user/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/user-PE5101D:@/tmp/.ICE-unix/3973,unix/user-PE5101D:/tmp/.ICE-unix/3973', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/58236832_251c_465f_9fac_79e014c2cbee', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':1', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/gdm/Xauthority', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'GNOME_TERMINAL_SERVICE': ':1.109', 'SSH_AGENT_LAUNCHER': 'gnome-keyring', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/user/bunker_ws/install/yolov_ros:/home/user/bunker_ws/install/bunker_base:/home/user/bunker_ws/install/bunker_msgs:/home/user/bunker_ws/install/bunker_core:/home/user/ros2_ws/install/vaughan_pilot:/home/user/ros2_ws/install/teleoperations:/home/user/ros2_ws/install/abd_package:/home/user/abd_ws_2/install/yolov_ros:/home/user/abd_ws_2/install/tests:/home/user/ros2_ws/src/install/vaughan_pilot:/home/user/ros2_ws/src/install/teleoperations:/home/user/ros2_ws/src/install/abd_package:/opt/ros/humble', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'QT_IM_MODULE': 'ibus', 'DISCORD_BOT_TOKEN': ' MTUxMjE0ODgwODY0MzkwMzczOA.GU8NIM.gKABfzJUwSN9_mQeqXkqaBTRfig9UtUJb5Hic0', 'PWD': '/home/user/bunker_ws/build/bunker_core', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'NVM_CD_FLAGS': '', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/user/bunker_ws/build/bunker_core/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/user/bunker_ws/install/bunker_core/lib/python3.10/site-packages:/home/user/bunker_ws/install/yolov_ros/lib/python3.10/site-packages:/home/user/bunker_ws/install/bunker_msgs/local/lib/python3.10/dist-packages:/home/user/bunker_ws/install/bunker_core/lib/python3.10/site-packages:/home/user/ros2_ws/install/vaughan_pilot/lib/python3.10/site-packages:/home/user/ros2_ws/install/teleoperations/lib/python3.10/site-packages:/home/user/ros2_ws/install/abd_package/lib/python3.10/site-packages:/home/user/abd_ws_2/install/yolov_ros/lib/python3.10/site-packages:/home/user/abd_ws_2/install/tests/lib/python3.10/site-packages:/home/user/ros2_ws/src/install/vaughan_pilot/lib/python3.10/site-packages:/home/user/ros2_ws/src/install/teleoperations/lib/python3.10/site-packages:/home/user/ros2_ws/src/install/abd_package/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'COLCON': '1', 'VTE_VERSION': '6800', 'CMAKE_PREFIX_PATH': '/home/user/bunker_ws/install/bunker_base:/home/user/bunker_ws/install/ugv_sdk:/home/user/bunker_ws/install/bunker_msgs:/home/user/abd_ws_2/install/ugv_sdk'}, 'shell': False}
+[0.600804] (-) TimerEvent: {}
+[0.656871] (bunker_core) StdoutLine: {'line': b'running egg_info\n'}
+[0.666620] (bunker_core) StdoutLine: {'line': b'writing ../../build/bunker_core/bunker_core.egg-info/PKG-INFO\n'}
+[0.666895] (bunker_core) StdoutLine: {'line': b'writing dependency_links to ../../build/bunker_core/bunker_core.egg-info/dependency_links.txt\n'}
+[0.667122] (bunker_core) StdoutLine: {'line': b'writing entry points to ../../build/bunker_core/bunker_core.egg-info/entry_points.txt\n'}
+[0.667202] (bunker_core) StdoutLine: {'line': b'writing requirements to ../../build/bunker_core/bunker_core.egg-info/requires.txt\n'}
+[0.667252] (bunker_core) StdoutLine: {'line': b'writing top-level names to ../../build/bunker_core/bunker_core.egg-info/top_level.txt\n'}
+[0.700911] (-) TimerEvent: {}
+[0.801127] (-) TimerEvent: {}
+[0.825879] (bunker_core) StdoutLine: {'line': b"reading manifest file '../../build/bunker_core/bunker_core.egg-info/SOURCES.txt'\n"}
+[0.826956] (bunker_core) StdoutLine: {'line': b"writing manifest file '../../build/bunker_core/bunker_core.egg-info/SOURCES.txt'\n"}
+[0.826990] (bunker_core) StdoutLine: {'line': b'running build\n'}
+[0.827059] (bunker_core) StdoutLine: {'line': b'running build_py\n'}
+[0.827312] (bunker_core) StdoutLine: {'line': b'copying bunker_core/pose_calculator_node.py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core\n'}
+[0.827648] (bunker_core) StdoutLine: {'line': b'copying bunker_core/path_generator_node_abd.py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core\n'}
+[0.827877] (bunker_core) StdoutLine: {'line': b'copying bunker_core/realsense_left_publisher_node.py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core\n'}
+[0.828049] (bunker_core) StdoutLine: {'line': b'copying bunker_core/gps_logger_node.py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core\n'}
+[0.828254] (bunker_core) StdoutLine: {'line': b'copying bunker_core/gps_cordinates_checker_node.py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core\n'}
+[0.828416] (bunker_core) StdoutLine: {'line': b'copying bunker_core/path_planning_node.py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core\n'}
+[0.828568] (bunker_core) StdoutLine: {'line': b'copying bunker_core/Webhook.py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core\n'}
+[0.828739] (bunker_core) StdoutLine: {'line': b'copying bunker_core/multi_cam_collision_avoidance.py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core\n'}
+[0.828922] (bunker_core) StdoutLine: {'line': b'copying bunker_core/path_generator_node_original.py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core\n'}
+[0.829115] (bunker_core) StdoutLine: {'line': b'copying bunker_core/stanlynavigation_node_original_abd.py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core\n'}
+[0.829321] (bunker_core) StdoutLine: {'line': b'copying bunker_core/can_feedback_node.py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core\n'}
+[0.829517] (bunker_core) StdoutLine: {'line': b'copying bunker_core/gps_subscriber_node.py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core\n'}
+[0.829670] (bunker_core) StdoutLine: {'line': b'copying bunker_core/robot_teleop_node.py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core\n'}
+[0.829833] (bunker_core) StdoutLine: {'line': b'copying bunker_core/discord_zigzag_test_node.py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core\n'}
+[0.830121] (bunker_core) StdoutLine: {'line': b'copying bunker_core/path_generator_node_original (copy).py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core\n'}
+[0.830321] (bunker_core) StdoutLine: {'line': b'copying bunker_core/realsense_top_right_publisher_node.py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core\n'}
+[0.830474] (bunker_core) StdoutLine: {'line': b'copying bunker_core/robot_controller_node.py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core\n'}
+[0.830631] (bunker_core) StdoutLine: {'line': b'copying bunker_core/realsense_rear_left_publisher_node.py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core\n'}
+[0.830724] (bunker_core) StdoutLine: {'line': b'copying bunker_core/realsense_right_publisher_node.py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core\n'}
+[0.830882] (bunker_core) StdoutLine: {'line': b'copying bunker_core/path_generator_node.py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core\n'}
+[0.831096] (bunker_core) StdoutLine: {'line': b'copying bunker_core/www.py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core\n'}
+[0.831310] (bunker_core) StdoutLine: {'line': b'copying bunker_core/dodging_node.py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core\n'}
+[0.831495] (bunker_core) StdoutLine: {'line': b'copying bunker_core/realsense_publisher_node.py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core\n'}
+[0.831652] (bunker_core) StdoutLine: {'line': b'copying bunker_core/Untitled-1.py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core\n'}
+[0.831862] (bunker_core) StdoutLine: {'line': b'copying bunker_core/cargohauling_navigation_node.py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core\n'}
+[0.832145] (bunker_core) StdoutLine: {'line': b'copying bunker_core/stanlynavigation_node_original.py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core\n'}
+[0.832315] (bunker_core) StdoutLine: {'line': b'copying bunker_core/gps_node.py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core\n'}
+[0.832430] (bunker_core) StdoutLine: {'line': b'copying bunker_core/path_perimeter_node.py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core\n'}
+[0.832569] (bunker_core) StdoutLine: {'line': b'copying bunker_core/follow_master_node.py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core\n'}
+[0.832710] (bunker_core) StdoutLine: {'line': b'copying bunker_core/discord_status_test_node.py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core\n'}
+[0.832951] (bunker_core) StdoutLine: {'line': b'copying bunker_core/path_generator_node_realigned.py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core\n'}
+[0.833085] (bunker_core) StdoutLine: {'line': b'copying bunker_core/obstacle_stop_node.py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core\n'}
+[0.833233] (bunker_core) StdoutLine: {'line': b'copying bunker_core/realsense_top_left_publisher_node.py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core\n'}
+[0.833389] (bunker_core) StdoutLine: {'line': b'copying bunker_core/bash_script_node.py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core\n'}
+[0.833541] (bunker_core) StdoutLine: {'line': b'copying bunker_core/stanlynavigation_node_dodging.py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core\n'}
+[0.833670] (bunker_core) StdoutLine: {'line': b'copying bunker_core/realsense_rear_right_publisher_node.py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core\n'}
+[0.833820] (bunker_core) StdoutLine: {'line': b'copying bunker_core/stanlynavigation_node.py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core\n'}
+[0.834161] (bunker_core) StdoutLine: {'line': b'copying bunker_core/stanlynavigation_node (copy).py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core\n'}
+[0.834365] (bunker_core) StdoutLine: {'line': b'copying bunker_core/cargo_path_perimeter_node.py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core\n'}
+[0.834604] (bunker_core) StdoutLine: {'line': b'copying bunker_core/path_perimeter_node_original.py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core\n'}
+[0.834787] (bunker_core) StdoutLine: {'line': b'copying bunker_core/collision_avoidance_node_abd.py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core\n'}
+[0.834992] (bunker_core) StdoutLine: {'line': b'copying bunker_core/__init__.py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core\n'}
+[0.835037] (bunker_core) StdoutLine: {'line': b'copying bunker_core/dogging_pro.py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core\n'}
+[0.835234] (bunker_core) StdoutLine: {'line': b'copying bunker_core/path_generator_node (copy).py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core\n'}
+[0.835439] (bunker_core) StdoutLine: {'line': b'copying bunker_core/object_detection_node.py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core\n'}
+[0.835617] (bunker_core) StdoutLine: {'line': b'copying bunker_core/realsense_trailer_rear_publisher_node.py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core\n'}
+[0.835761] (bunker_core) StdoutLine: {'line': b'copying bunker_core/IMU_node.py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core\n'}
+[0.835946] (bunker_core) StdoutLine: {'line': b'copying bunker_core/collision_avoidance_node.py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core\n'}
+[0.836145] (bunker_core) StdoutLine: {'line': b'copying bunker_core/discord_zigzag_test_node (copy).py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core\n'}
+[0.836325] (bunker_core) StdoutLine: {'line': b'copying bunker_core/navigation_node.py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core\n'}
+[0.836904] (bunker_core) StdoutLine: {'line': b'running install\n'}
+[0.839373] (bunker_core) StdoutLine: {'line': b'running install_lib\n'}
+[0.849473] (bunker_core) StdoutLine: {'line': b'copying /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core/object_detection_node.py -> /home/user/bunker_ws/install/bunker_core/lib/python3.10/site-packages/bunker_core\n'}
+[0.850146] (bunker_core) StdoutLine: {'line': b'byte-compiling /home/user/bunker_ws/install/bunker_core/lib/python3.10/site-packages/bunker_core/object_detection_node.py to object_detection_node.cpython-310.pyc\n'}
+[0.850784] (bunker_core) StdoutLine: {'line': b'running install_data\n'}
+[0.850819] (bunker_core) StdoutLine: {'line': b'copying resource/bunker_core -> /home/user/bunker_ws/install/bunker_core/share/ament_index/resource_index/packages\n'}
+[0.850913] (bunker_core) StdoutLine: {'line': b'copying package.xml -> /home/user/bunker_ws/install/bunker_core/share/bunker_core\n'}
+[0.850944] (bunker_core) StdoutLine: {'line': b'copying launch/ekf.launch.py -> /home/user/bunker_ws/install/bunker_core/share/bunker_core/launch\n'}
+[0.851104] (bunker_core) StdoutLine: {'line': b'copying launch/start_robot_launch.py -> /home/user/bunker_ws/install/bunker_core/share/bunker_core/launch\n'}
+[0.851309] (bunker_core) StdoutLine: {'line': b'copying launch/cargo_record.launch.py -> /home/user/bunker_ws/install/bunker_core/share/bunker_core/launch\n'}
+[0.851460] (bunker_core) StdoutLine: {'line': b'copying launch/multi_cam_collision.launch.py -> /home/user/bunker_ws/install/bunker_core/share/bunker_core/launch\n'}
+[0.851609] (bunker_core) StdoutLine: {'line': b'copying config/ekf.yaml -> /home/user/bunker_ws/install/bunker_core/share/bunker_core/config\n'}
+[0.851747] (bunker_core) StdoutLine: {'line': b'running install_egg_info\n'}
+[0.861262] (bunker_core) StdoutLine: {'line': b"removing '/home/user/bunker_ws/install/bunker_core/lib/python3.10/site-packages/bunker_core-0.0.0-py3.10.egg-info' (and everything under it)\n"}
+[0.861358] (bunker_core) StdoutLine: {'line': b'Copying ../../build/bunker_core/bunker_core.egg-info to /home/user/bunker_ws/install/bunker_core/lib/python3.10/site-packages/bunker_core-0.0.0-py3.10.egg-info\n'}
+[0.862001] (bunker_core) StdoutLine: {'line': b'running install_scripts\n'}
+[0.901133] (-) TimerEvent: {}
+[0.947664] (bunker_core) StdoutLine: {'line': b'Installing IMU_node script to /home/user/bunker_ws/install/bunker_core/lib/bunker_core\n'}
+[0.947779] (bunker_core) StdoutLine: {'line': b'Installing can_feedback_node script to /home/user/bunker_ws/install/bunker_core/lib/bunker_core\n'}
+[0.947811] (bunker_core) StdoutLine: {'line': b'Installing cargo_path_perimeter_node script to /home/user/bunker_ws/install/bunker_core/lib/bunker_core\n'}
+[0.947870] (bunker_core) StdoutLine: {'line': b'Installing cargohauling_navigation_node script to /home/user/bunker_ws/install/bunker_core/lib/bunker_core\n'}
+[0.947917] (bunker_core) StdoutLine: {'line': b'Installing collision_avoidance_node script to /home/user/bunker_ws/install/bunker_core/lib/bunker_core\n'}
+[0.947941] (bunker_core) StdoutLine: {'line': b'Installing collision_avoidance_node_abd script to /home/user/bunker_ws/install/bunker_core/lib/bunker_core\n'}
+[0.947987] (bunker_core) StdoutLine: {'line': b'Installing discord_status_test_node script to /home/user/bunker_ws/install/bunker_core/lib/bunker_core\n'}
+[0.948010] (bunker_core) StdoutLine: {'line': b'Installing discord_zigzag_test_node script to /home/user/bunker_ws/install/bunker_core/lib/bunker_core\n'}
+[0.948049] (bunker_core) StdoutLine: {'line': b'Installing dodging_node script to /home/user/bunker_ws/install/bunker_core/lib/bunker_core\n'}
+[0.948090] (bunker_core) StdoutLine: {'line': b'Installing gps_logger_node script to /home/user/bunker_ws/install/bunker_core/lib/bunker_core\n'}
+[0.948126] (bunker_core) StdoutLine: {'line': b'Installing gps_node script to /home/user/bunker_ws/install/bunker_core/lib/bunker_core\n'}
+[0.948186] (bunker_core) StdoutLine: {'line': b'Installing gps_subscriber_node script to /home/user/bunker_ws/install/bunker_core/lib/bunker_core\n'}
+[0.948231] (bunker_core) StdoutLine: {'line': b'Installing multi_cam_collision_avoidance script to /home/user/bunker_ws/install/bunker_core/lib/bunker_core\n'}
+[0.948255] (bunker_core) StdoutLine: {'line': b'Installing navigation_node script to /home/user/bunker_ws/install/bunker_core/lib/bunker_core\n'}
+[0.948290] (bunker_core) StdoutLine: {'line': b'Installing object_detection_node script to /home/user/bunker_ws/install/bunker_core/lib/bunker_core\n'}
+[0.948332] (bunker_core) StdoutLine: {'line': b'Installing obstacle_stop_node script to /home/user/bunker_ws/install/bunker_core/lib/bunker_core\n'}
+[0.948355] (bunker_core) StdoutLine: {'line': b'Installing path_generator_node script to /home/user/bunker_ws/install/bunker_core/lib/bunker_core\n'}
+[0.948392] (bunker_core) StdoutLine: {'line': b'Installing path_generator_node_abd script to /home/user/bunker_ws/install/bunker_core/lib/bunker_core\n'}
+[0.948432] (bunker_core) StdoutLine: {'line': b'Installing path_generator_node_original script to /home/user/bunker_ws/install/bunker_core/lib/bunker_core\n'}
+[0.948456] (bunker_core) StdoutLine: {'line': b'Installing path_perimeter_node script to /home/user/bunker_ws/install/bunker_core/lib/bunker_core\n'}
+[0.948501] (bunker_core) StdoutLine: {'line': b'Installing path_planning_node script to /home/user/bunker_ws/install/bunker_core/lib/bunker_core\n'}
+[0.948522] (bunker_core) StdoutLine: {'line': b'Installing pose_calculator_node script to /home/user/bunker_ws/install/bunker_core/lib/bunker_core\n'}
+[0.948544] (bunker_core) StdoutLine: {'line': b'Installing realsense_left_publisher_node script to /home/user/bunker_ws/install/bunker_core/lib/bunker_core\n'}
+[0.948588] (bunker_core) StdoutLine: {'line': b'Installing realsense_publisher_node script to /home/user/bunker_ws/install/bunker_core/lib/bunker_core\n'}
+[0.948610] (bunker_core) StdoutLine: {'line': b'Installing realsense_rear_left_publisher_node script to /home/user/bunker_ws/install/bunker_core/lib/bunker_core\n'}
+[0.948660] (bunker_core) StdoutLine: {'line': b'Installing realsense_rear_right_publisher_node script to /home/user/bunker_ws/install/bunker_core/lib/bunker_core\n'}
+[0.948693] (bunker_core) StdoutLine: {'line': b'Installing realsense_right_publisher_node script to /home/user/bunker_ws/install/bunker_core/lib/bunker_core\n'}
+[0.948725] (bunker_core) StdoutLine: {'line': b'Installing realsense_top_left_publisher_node script to /home/user/bunker_ws/install/bunker_core/lib/bunker_core\n'}
+[0.948760] (bunker_core) StdoutLine: {'line': b'Installing realsense_top_right_publisher_node script to /home/user/bunker_ws/install/bunker_core/lib/bunker_core\n'}
+[0.948783] (bunker_core) StdoutLine: {'line': b'Installing realsense_trailer_rear_publisher_node script to /home/user/bunker_ws/install/bunker_core/lib/bunker_core\n'}
+[0.948812] (bunker_core) StdoutLine: {'line': b'Installing robot_controller_node script to /home/user/bunker_ws/install/bunker_core/lib/bunker_core\n'}
+[0.948843] (bunker_core) StdoutLine: {'line': b'Installing robot_teleop_node script to /home/user/bunker_ws/install/bunker_core/lib/bunker_core\n'}
+[0.948874] (bunker_core) StdoutLine: {'line': b'Installing stanlynavigation_node script to /home/user/bunker_ws/install/bunker_core/lib/bunker_core\n'}
+[0.948905] (bunker_core) StdoutLine: {'line': b'Installing stanlynavigation_node_dodging script to /home/user/bunker_ws/install/bunker_core/lib/bunker_core\n'}
+[0.948933] (bunker_core) StdoutLine: {'line': b'Installing stanlynavigation_node_original script to /home/user/bunker_ws/install/bunker_core/lib/bunker_core\n'}
+[0.948962] (bunker_core) StdoutLine: {'line': b'Installing stanlynavigation_node_original_abd script to /home/user/bunker_ws/install/bunker_core/lib/bunker_core\n'}
+[0.949539] (bunker_core) StdoutLine: {'line': b"writing list of installed files to '/home/user/bunker_ws/build/bunker_core/install.log'\n"}
+[0.964067] (bunker_core) CommandEnded: {'returncode': 0}
+[0.977505] (bunker_core) JobEnded: {'identifier': 'bunker_core', 'rc': 0}
+[0.977865] (-) EventReactorShutdown: {}

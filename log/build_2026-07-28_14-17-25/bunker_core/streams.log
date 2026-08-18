@@ -1,0 +1,211 @@
+[0.680s] Invoking command in '/home/user/bunker_ws/build/bunker_core': PYTHONPATH=/home/user/bunker_ws/build/bunker_core/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/user/bunker_ws/install/bunker_core/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/user/bunker_ws/build/bunker_core/build
+[0.862s] running develop
+[0.997s] Removing /home/user/bunker_ws/install/bunker_core/lib/python3.10/site-packages/bunker-core.egg-link (link to .)
+[1.017s] Invoked command in '/home/user/bunker_ws/build/bunker_core' returned '0': PYTHONPATH=/home/user/bunker_ws/build/bunker_core/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/user/bunker_ws/install/bunker_core/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/user/bunker_ws/build/bunker_core/build
+[1.019s] Invoking command in '/home/user/bunker_ws/src/bunker_core': PYTHONPATH=/home/user/bunker_ws/build/bunker_core/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/user/bunker_ws/install/bunker_core/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/bunker_core build --build-base /home/user/bunker_ws/build/bunker_core/build install --record /home/user/bunker_ws/build/bunker_core/install.log --install-scripts $base/lib/bunker_core --single-version-externally-managed install_data --force
+[1.174s] running egg_info
+[1.184s] writing ../../build/bunker_core/bunker_core.egg-info/PKG-INFO
+[1.184s] writing dependency_links to ../../build/bunker_core/bunker_core.egg-info/dependency_links.txt
+[1.184s] writing entry points to ../../build/bunker_core/bunker_core.egg-info/entry_points.txt
+[1.184s] writing requirements to ../../build/bunker_core/bunker_core.egg-info/requires.txt
+[1.184s] writing top-level names to ../../build/bunker_core/bunker_core.egg-info/top_level.txt
+[1.302s] reading manifest file '../../build/bunker_core/bunker_core.egg-info/SOURCES.txt'
+[1.303s] writing manifest file '../../build/bunker_core/bunker_core.egg-info/SOURCES.txt'
+[1.303s] running build
+[1.303s] running build_py
+[1.304s] creating /home/user/bunker_ws/build/bunker_core/build
+[1.304s] creating /home/user/bunker_ws/build/bunker_core/build/lib
+[1.304s] creating /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core
+[1.304s] copying bunker_core/pose_calculator_node.py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core
+[1.304s] copying bunker_core/path_generator_node_abd.py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core
+[1.305s] copying bunker_core/realsense_left_publisher_node.py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core
+[1.305s] copying bunker_core/gps_cordinates_checker_node.py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core
+[1.305s] copying bunker_core/path_planning_node.py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core
+[1.305s] copying bunker_core/Webhook.py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core
+[1.305s] copying bunker_core/multi_cam_collision_avoidance.py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core
+[1.306s] copying bunker_core/path_generator_node_original.py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core
+[1.306s] copying bunker_core/stanlynavigation_node_original_abd.py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core
+[1.306s] copying bunker_core/can_feedback_node.py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core
+[1.306s] copying bunker_core/gps_subscriber_node.py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core
+[1.307s] copying bunker_core/robot_teleop_node.py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core
+[1.307s] copying bunker_core/discord_zigzag_test_node.py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core
+[1.307s] copying bunker_core/path_generator_node_original (copy).py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core
+[1.307s] copying bunker_core/realsense_top_right_publisher_node.py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core
+[1.308s] copying bunker_core/robot_controller_node.py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core
+[1.308s] copying bunker_core/realsense_rear_left_publisher_node.py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core
+[1.308s] copying bunker_core/realsense_right_publisher_node.py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core
+[1.308s] copying bunker_core/path_generator_node.py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core
+[1.309s] copying bunker_core/www.py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core
+[1.309s] copying bunker_core/dodging_node.py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core
+[1.309s] copying bunker_core/realsense_publisher_node.py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core
+[1.309s] copying bunker_core/Untitled-1.py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core
+[1.309s] copying bunker_core/cargohauling_navigation_node.py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core
+[1.310s] copying bunker_core/stanlynavigation_node_original.py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core
+[1.310s] copying bunker_core/gps_node.py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core
+[1.310s] copying bunker_core/path_perimeter_node.py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core
+[1.310s] copying bunker_core/follow_master_node.py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core
+[1.310s] copying bunker_core/discord_status_test_node.py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core
+[1.311s] copying bunker_core/path_generator_node_realigned.py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core
+[1.311s] copying bunker_core/obstacle_stop_node.py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core
+[1.311s] copying bunker_core/realsense_top_left_publisher_node.py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core
+[1.311s] copying bunker_core/bash_script_node.py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core
+[1.312s] copying bunker_core/stanlynavigation_node_dodging.py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core
+[1.312s] copying bunker_core/realsense_rear_right_publisher_node.py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core
+[1.312s] copying bunker_core/stanlynavigation_node.py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core
+[1.312s] copying bunker_core/stanlynavigation_node (copy).py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core
+[1.312s] copying bunker_core/cargo_path_perimeter_node.py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core
+[1.313s] copying bunker_core/path_perimeter_node_original.py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core
+[1.313s] copying bunker_core/collision_avoidance_node_abd.py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core
+[1.313s] copying bunker_core/__init__.py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core
+[1.313s] copying bunker_core/dogging_pro.py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core
+[1.314s] copying bunker_core/path_generator_node (copy).py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core
+[1.314s] copying bunker_core/realsense_trailer_rear_publisher_node.py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core
+[1.314s] copying bunker_core/IMU_node.py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core
+[1.314s] copying bunker_core/collision_avoidance_node.py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core
+[1.314s] copying bunker_core/discord_zigzag_test_node (copy).py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core
+[1.315s] copying bunker_core/navigation_node.py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core
+[1.315s] running install
+[1.319s] running install_lib
+[1.330s] creating /home/user/bunker_ws/install/bunker_core/lib/python3.10/site-packages/bunker_core
+[1.330s] copying /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core/pose_calculator_node.py -> /home/user/bunker_ws/install/bunker_core/lib/python3.10/site-packages/bunker_core
+[1.330s] copying /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core/path_generator_node_abd.py -> /home/user/bunker_ws/install/bunker_core/lib/python3.10/site-packages/bunker_core
+[1.330s] copying /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core/realsense_left_publisher_node.py -> /home/user/bunker_ws/install/bunker_core/lib/python3.10/site-packages/bunker_core
+[1.330s] copying /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core/gps_cordinates_checker_node.py -> /home/user/bunker_ws/install/bunker_core/lib/python3.10/site-packages/bunker_core
+[1.331s] copying /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core/path_planning_node.py -> /home/user/bunker_ws/install/bunker_core/lib/python3.10/site-packages/bunker_core
+[1.331s] copying /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core/Webhook.py -> /home/user/bunker_ws/install/bunker_core/lib/python3.10/site-packages/bunker_core
+[1.331s] copying /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core/multi_cam_collision_avoidance.py -> /home/user/bunker_ws/install/bunker_core/lib/python3.10/site-packages/bunker_core
+[1.331s] copying /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core/path_generator_node_original.py -> /home/user/bunker_ws/install/bunker_core/lib/python3.10/site-packages/bunker_core
+[1.331s] copying /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core/stanlynavigation_node_original_abd.py -> /home/user/bunker_ws/install/bunker_core/lib/python3.10/site-packages/bunker_core
+[1.331s] copying /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core/can_feedback_node.py -> /home/user/bunker_ws/install/bunker_core/lib/python3.10/site-packages/bunker_core
+[1.331s] copying /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core/gps_subscriber_node.py -> /home/user/bunker_ws/install/bunker_core/lib/python3.10/site-packages/bunker_core
+[1.331s] copying /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core/robot_teleop_node.py -> /home/user/bunker_ws/install/bunker_core/lib/python3.10/site-packages/bunker_core
+[1.331s] copying /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core/discord_zigzag_test_node.py -> /home/user/bunker_ws/install/bunker_core/lib/python3.10/site-packages/bunker_core
+[1.331s] copying /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core/path_generator_node_original (copy).py -> /home/user/bunker_ws/install/bunker_core/lib/python3.10/site-packages/bunker_core
+[1.331s] copying /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core/realsense_top_right_publisher_node.py -> /home/user/bunker_ws/install/bunker_core/lib/python3.10/site-packages/bunker_core
+[1.331s] copying /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core/robot_controller_node.py -> /home/user/bunker_ws/install/bunker_core/lib/python3.10/site-packages/bunker_core
+[1.331s] copying /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core/realsense_rear_left_publisher_node.py -> /home/user/bunker_ws/install/bunker_core/lib/python3.10/site-packages/bunker_core
+[1.331s] copying /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core/realsense_right_publisher_node.py -> /home/user/bunker_ws/install/bunker_core/lib/python3.10/site-packages/bunker_core
+[1.331s] copying /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core/path_generator_node.py -> /home/user/bunker_ws/install/bunker_core/lib/python3.10/site-packages/bunker_core
+[1.331s] copying /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core/www.py -> /home/user/bunker_ws/install/bunker_core/lib/python3.10/site-packages/bunker_core
+[1.331s] copying /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core/dodging_node.py -> /home/user/bunker_ws/install/bunker_core/lib/python3.10/site-packages/bunker_core
+[1.331s] copying /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core/realsense_publisher_node.py -> /home/user/bunker_ws/install/bunker_core/lib/python3.10/site-packages/bunker_core
+[1.331s] copying /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core/Untitled-1.py -> /home/user/bunker_ws/install/bunker_core/lib/python3.10/site-packages/bunker_core
+[1.331s] copying /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core/cargohauling_navigation_node.py -> /home/user/bunker_ws/install/bunker_core/lib/python3.10/site-packages/bunker_core
+[1.331s] copying /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core/stanlynavigation_node_original.py -> /home/user/bunker_ws/install/bunker_core/lib/python3.10/site-packages/bunker_core
+[1.331s] copying /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core/gps_node.py -> /home/user/bunker_ws/install/bunker_core/lib/python3.10/site-packages/bunker_core
+[1.331s] copying /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core/path_perimeter_node.py -> /home/user/bunker_ws/install/bunker_core/lib/python3.10/site-packages/bunker_core
+[1.331s] copying /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core/follow_master_node.py -> /home/user/bunker_ws/install/bunker_core/lib/python3.10/site-packages/bunker_core
+[1.331s] copying /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core/discord_status_test_node.py -> /home/user/bunker_ws/install/bunker_core/lib/python3.10/site-packages/bunker_core
+[1.332s] copying /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core/path_generator_node_realigned.py -> /home/user/bunker_ws/install/bunker_core/lib/python3.10/site-packages/bunker_core
+[1.332s] copying /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core/obstacle_stop_node.py -> /home/user/bunker_ws/install/bunker_core/lib/python3.10/site-packages/bunker_core
+[1.332s] copying /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core/realsense_top_left_publisher_node.py -> /home/user/bunker_ws/install/bunker_core/lib/python3.10/site-packages/bunker_core
+[1.332s] copying /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core/bash_script_node.py -> /home/user/bunker_ws/install/bunker_core/lib/python3.10/site-packages/bunker_core
+[1.332s] copying /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core/stanlynavigation_node_dodging.py -> /home/user/bunker_ws/install/bunker_core/lib/python3.10/site-packages/bunker_core
+[1.332s] copying /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core/realsense_rear_right_publisher_node.py -> /home/user/bunker_ws/install/bunker_core/lib/python3.10/site-packages/bunker_core
+[1.332s] copying /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core/stanlynavigation_node.py -> /home/user/bunker_ws/install/bunker_core/lib/python3.10/site-packages/bunker_core
+[1.332s] copying /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core/stanlynavigation_node (copy).py -> /home/user/bunker_ws/install/bunker_core/lib/python3.10/site-packages/bunker_core
+[1.332s] copying /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core/cargo_path_perimeter_node.py -> /home/user/bunker_ws/install/bunker_core/lib/python3.10/site-packages/bunker_core
+[1.332s] copying /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core/path_perimeter_node_original.py -> /home/user/bunker_ws/install/bunker_core/lib/python3.10/site-packages/bunker_core
+[1.332s] copying /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core/collision_avoidance_node_abd.py -> /home/user/bunker_ws/install/bunker_core/lib/python3.10/site-packages/bunker_core
+[1.332s] copying /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core/__init__.py -> /home/user/bunker_ws/install/bunker_core/lib/python3.10/site-packages/bunker_core
+[1.332s] copying /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core/dogging_pro.py -> /home/user/bunker_ws/install/bunker_core/lib/python3.10/site-packages/bunker_core
+[1.332s] copying /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core/path_generator_node (copy).py -> /home/user/bunker_ws/install/bunker_core/lib/python3.10/site-packages/bunker_core
+[1.332s] copying /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core/realsense_trailer_rear_publisher_node.py -> /home/user/bunker_ws/install/bunker_core/lib/python3.10/site-packages/bunker_core
+[1.332s] copying /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core/IMU_node.py -> /home/user/bunker_ws/install/bunker_core/lib/python3.10/site-packages/bunker_core
+[1.332s] copying /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core/collision_avoidance_node.py -> /home/user/bunker_ws/install/bunker_core/lib/python3.10/site-packages/bunker_core
+[1.332s] copying /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core/discord_zigzag_test_node (copy).py -> /home/user/bunker_ws/install/bunker_core/lib/python3.10/site-packages/bunker_core
+[1.332s] copying /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core/navigation_node.py -> /home/user/bunker_ws/install/bunker_core/lib/python3.10/site-packages/bunker_core
+[1.333s] byte-compiling /home/user/bunker_ws/install/bunker_core/lib/python3.10/site-packages/bunker_core/pose_calculator_node.py to pose_calculator_node.cpython-310.pyc
+[1.333s] byte-compiling /home/user/bunker_ws/install/bunker_core/lib/python3.10/site-packages/bunker_core/path_generator_node_abd.py to path_generator_node_abd.cpython-310.pyc
+[1.334s] byte-compiling /home/user/bunker_ws/install/bunker_core/lib/python3.10/site-packages/bunker_core/realsense_left_publisher_node.py to realsense_left_publisher_node.cpython-310.pyc
+[1.334s] byte-compiling /home/user/bunker_ws/install/bunker_core/lib/python3.10/site-packages/bunker_core/gps_cordinates_checker_node.py to gps_cordinates_checker_node.cpython-310.pyc
+[1.335s] byte-compiling /home/user/bunker_ws/install/bunker_core/lib/python3.10/site-packages/bunker_core/path_planning_node.py to path_planning_node.cpython-310.pyc
+[1.335s] byte-compiling /home/user/bunker_ws/install/bunker_core/lib/python3.10/site-packages/bunker_core/Webhook.py to Webhook.cpython-310.pyc
+[1.335s] byte-compiling /home/user/bunker_ws/install/bunker_core/lib/python3.10/site-packages/bunker_core/multi_cam_collision_avoidance.py to multi_cam_collision_avoidance.cpython-310.pyc
+[1.336s] byte-compiling /home/user/bunker_ws/install/bunker_core/lib/python3.10/site-packages/bunker_core/path_generator_node_original.py to path_generator_node_original.cpython-310.pyc
+[1.337s] byte-compiling /home/user/bunker_ws/install/bunker_core/lib/python3.10/site-packages/bunker_core/stanlynavigation_node_original_abd.py to stanlynavigation_node_original_abd.cpython-310.pyc
+[1.338s] byte-compiling /home/user/bunker_ws/install/bunker_core/lib/python3.10/site-packages/bunker_core/can_feedback_node.py to can_feedback_node.cpython-310.pyc
+[1.338s] byte-compiling /home/user/bunker_ws/install/bunker_core/lib/python3.10/site-packages/bunker_core/gps_subscriber_node.py to gps_subscriber_node.cpython-310.pyc
+[1.339s] byte-compiling /home/user/bunker_ws/install/bunker_core/lib/python3.10/site-packages/bunker_core/robot_teleop_node.py to robot_teleop_node.cpython-310.pyc
+[1.339s] byte-compiling /home/user/bunker_ws/install/bunker_core/lib/python3.10/site-packages/bunker_core/discord_zigzag_test_node.py to discord_zigzag_test_node.cpython-310.pyc
+[1.340s] byte-compiling /home/user/bunker_ws/install/bunker_core/lib/python3.10/site-packages/bunker_core/path_generator_node_original (copy).py to path_generator_node_original (copy).cpython-310.pyc
+[1.341s] byte-compiling /home/user/bunker_ws/install/bunker_core/lib/python3.10/site-packages/bunker_core/realsense_top_right_publisher_node.py to realsense_top_right_publisher_node.cpython-310.pyc
+[1.342s] byte-compiling /home/user/bunker_ws/install/bunker_core/lib/python3.10/site-packages/bunker_core/robot_controller_node.py to robot_controller_node.cpython-310.pyc
+[1.342s] byte-compiling /home/user/bunker_ws/install/bunker_core/lib/python3.10/site-packages/bunker_core/realsense_rear_left_publisher_node.py to realsense_rear_left_publisher_node.cpython-310.pyc
+[1.342s] byte-compiling /home/user/bunker_ws/install/bunker_core/lib/python3.10/site-packages/bunker_core/realsense_right_publisher_node.py to realsense_right_publisher_node.cpython-310.pyc
+[1.342s] byte-compiling /home/user/bunker_ws/install/bunker_core/lib/python3.10/site-packages/bunker_core/path_generator_node.py to path_generator_node.cpython-310.pyc
+[1.343s] byte-compiling /home/user/bunker_ws/install/bunker_core/lib/python3.10/site-packages/bunker_core/www.py to www.cpython-310.pyc
+[1.344s] byte-compiling /home/user/bunker_ws/install/bunker_core/lib/python3.10/site-packages/bunker_core/dodging_node.py to dodging_node.cpython-310.pyc
+[1.345s] byte-compiling /home/user/bunker_ws/install/bunker_core/lib/python3.10/site-packages/bunker_core/realsense_publisher_node.py to realsense_publisher_node.cpython-310.pyc
+[1.345s] byte-compiling /home/user/bunker_ws/install/bunker_core/lib/python3.10/site-packages/bunker_core/Untitled-1.py to Untitled-1.cpython-310.pyc
+[1.346s] byte-compiling /home/user/bunker_ws/install/bunker_core/lib/python3.10/site-packages/bunker_core/cargohauling_navigation_node.py to cargohauling_navigation_node.cpython-310.pyc
+[1.347s] byte-compiling /home/user/bunker_ws/install/bunker_core/lib/python3.10/site-packages/bunker_core/stanlynavigation_node_original.py to stanlynavigation_node_original.cpython-310.pyc
+[1.348s] byte-compiling /home/user/bunker_ws/install/bunker_core/lib/python3.10/site-packages/bunker_core/gps_node.py to gps_node.cpython-310.pyc
+[1.348s] byte-compiling /home/user/bunker_ws/install/bunker_core/lib/python3.10/site-packages/bunker_core/path_perimeter_node.py to path_perimeter_node.cpython-310.pyc
+[1.349s] byte-compiling /home/user/bunker_ws/install/bunker_core/lib/python3.10/site-packages/bunker_core/follow_master_node.py to follow_master_node.cpython-310.pyc
+[1.350s] byte-compiling /home/user/bunker_ws/install/bunker_core/lib/python3.10/site-packages/bunker_core/discord_status_test_node.py to discord_status_test_node.cpython-310.pyc
+[1.351s] byte-compiling /home/user/bunker_ws/install/bunker_core/lib/python3.10/site-packages/bunker_core/path_generator_node_realigned.py to path_generator_node_realigned.cpython-310.pyc
+[1.352s] byte-compiling /home/user/bunker_ws/install/bunker_core/lib/python3.10/site-packages/bunker_core/obstacle_stop_node.py to obstacle_stop_node.cpython-310.pyc
+[1.352s] byte-compiling /home/user/bunker_ws/install/bunker_core/lib/python3.10/site-packages/bunker_core/realsense_top_left_publisher_node.py to realsense_top_left_publisher_node.cpython-310.pyc
+[1.353s] byte-compiling /home/user/bunker_ws/install/bunker_core/lib/python3.10/site-packages/bunker_core/bash_script_node.py to bash_script_node.cpython-310.pyc
+[1.353s] byte-compiling /home/user/bunker_ws/install/bunker_core/lib/python3.10/site-packages/bunker_core/stanlynavigation_node_dodging.py to stanlynavigation_node_dodging.cpython-310.pyc
+[1.354s] byte-compiling /home/user/bunker_ws/install/bunker_core/lib/python3.10/site-packages/bunker_core/realsense_rear_right_publisher_node.py to realsense_rear_right_publisher_node.cpython-310.pyc
+[1.354s] byte-compiling /home/user/bunker_ws/install/bunker_core/lib/python3.10/site-packages/bunker_core/stanlynavigation_node.py to stanlynavigation_node.cpython-310.pyc
+[1.355s] byte-compiling /home/user/bunker_ws/install/bunker_core/lib/python3.10/site-packages/bunker_core/stanlynavigation_node (copy).py to stanlynavigation_node (copy).cpython-310.pyc
+[1.355s] byte-compiling /home/user/bunker_ws/install/bunker_core/lib/python3.10/site-packages/bunker_core/cargo_path_perimeter_node.py to cargo_path_perimeter_node.cpython-310.pyc
+[1.356s] byte-compiling /home/user/bunker_ws/install/bunker_core/lib/python3.10/site-packages/bunker_core/path_perimeter_node_original.py to path_perimeter_node_original.cpython-310.pyc
+[1.356s] byte-compiling /home/user/bunker_ws/install/bunker_core/lib/python3.10/site-packages/bunker_core/collision_avoidance_node_abd.py to collision_avoidance_node_abd.cpython-310.pyc
+[1.357s] byte-compiling /home/user/bunker_ws/install/bunker_core/lib/python3.10/site-packages/bunker_core/__init__.py to __init__.cpython-310.pyc
+[1.357s] byte-compiling /home/user/bunker_ws/install/bunker_core/lib/python3.10/site-packages/bunker_core/dogging_pro.py to dogging_pro.cpython-310.pyc
+[1.357s] byte-compiling /home/user/bunker_ws/install/bunker_core/lib/python3.10/site-packages/bunker_core/path_generator_node (copy).py to path_generator_node (copy).cpython-310.pyc
+[1.358s] byte-compiling /home/user/bunker_ws/install/bunker_core/lib/python3.10/site-packages/bunker_core/realsense_trailer_rear_publisher_node.py to realsense_trailer_rear_publisher_node.cpython-310.pyc
+[1.358s] byte-compiling /home/user/bunker_ws/install/bunker_core/lib/python3.10/site-packages/bunker_core/IMU_node.py to IMU_node.cpython-310.pyc
+[1.359s] byte-compiling /home/user/bunker_ws/install/bunker_core/lib/python3.10/site-packages/bunker_core/collision_avoidance_node.py to collision_avoidance_node.cpython-310.pyc
+[1.359s] byte-compiling /home/user/bunker_ws/install/bunker_core/lib/python3.10/site-packages/bunker_core/discord_zigzag_test_node (copy).py to discord_zigzag_test_node (copy).cpython-310.pyc
+[1.360s] byte-compiling /home/user/bunker_ws/install/bunker_core/lib/python3.10/site-packages/bunker_core/navigation_node.py to navigation_node.cpython-310.pyc
+[1.361s] running install_data
+[1.361s] copying resource/bunker_core -> /home/user/bunker_ws/install/bunker_core/share/ament_index/resource_index/packages
+[1.361s] copying package.xml -> /home/user/bunker_ws/install/bunker_core/share/bunker_core
+[1.361s] copying launch/ekf.launch.py -> /home/user/bunker_ws/install/bunker_core/share/bunker_core/launch
+[1.361s] copying launch/start_robot_launch.py -> /home/user/bunker_ws/install/bunker_core/share/bunker_core/launch
+[1.361s] copying launch/cargo_record.launch.py -> /home/user/bunker_ws/install/bunker_core/share/bunker_core/launch
+[1.361s] copying launch/multi_cam_collision.launch.py -> /home/user/bunker_ws/install/bunker_core/share/bunker_core/launch
+[1.361s] copying config/ekf.yaml -> /home/user/bunker_ws/install/bunker_core/share/bunker_core/config
+[1.361s] running install_egg_info
+[1.371s] Copying ../../build/bunker_core/bunker_core.egg-info to /home/user/bunker_ws/install/bunker_core/lib/python3.10/site-packages/bunker_core-0.0.0-py3.10.egg-info
+[1.372s] running install_scripts
+[1.457s] Installing IMU_node script to /home/user/bunker_ws/install/bunker_core/lib/bunker_core
+[1.458s] Installing can_feedback_node script to /home/user/bunker_ws/install/bunker_core/lib/bunker_core
+[1.458s] Installing cargo_path_perimeter_node script to /home/user/bunker_ws/install/bunker_core/lib/bunker_core
+[1.458s] Installing collision_avoidance_node script to /home/user/bunker_ws/install/bunker_core/lib/bunker_core
+[1.458s] Installing collision_avoidance_node_abd script to /home/user/bunker_ws/install/bunker_core/lib/bunker_core
+[1.458s] Installing discord_status_test_node script to /home/user/bunker_ws/install/bunker_core/lib/bunker_core
+[1.458s] Installing discord_zigzag_test_node script to /home/user/bunker_ws/install/bunker_core/lib/bunker_core
+[1.458s] Installing dodging_node script to /home/user/bunker_ws/install/bunker_core/lib/bunker_core
+[1.458s] Installing gps_node script to /home/user/bunker_ws/install/bunker_core/lib/bunker_core
+[1.458s] Installing gps_subscriber_node script to /home/user/bunker_ws/install/bunker_core/lib/bunker_core
+[1.458s] Installing multi_cam_collision_avoidance script to /home/user/bunker_ws/install/bunker_core/lib/bunker_core
+[1.458s] Installing navigation_node script to /home/user/bunker_ws/install/bunker_core/lib/bunker_core
+[1.458s] Installing obstacle_stop_node script to /home/user/bunker_ws/install/bunker_core/lib/bunker_core
+[1.458s] Installing path_generator_node script to /home/user/bunker_ws/install/bunker_core/lib/bunker_core
+[1.458s] Installing path_generator_node_abd script to /home/user/bunker_ws/install/bunker_core/lib/bunker_core
+[1.458s] Installing path_generator_node_original script to /home/user/bunker_ws/install/bunker_core/lib/bunker_core
+[1.458s] Installing path_perimeter_node script to /home/user/bunker_ws/install/bunker_core/lib/bunker_core
+[1.458s] Installing path_planning_node script to /home/user/bunker_ws/install/bunker_core/lib/bunker_core
+[1.458s] Installing pose_calculator_node script to /home/user/bunker_ws/install/bunker_core/lib/bunker_core
+[1.458s] Installing realsense_left_publisher_node script to /home/user/bunker_ws/install/bunker_core/lib/bunker_core
+[1.458s] Installing realsense_publisher_node script to /home/user/bunker_ws/install/bunker_core/lib/bunker_core
+[1.458s] Installing realsense_rear_left_publisher_node script to /home/user/bunker_ws/install/bunker_core/lib/bunker_core
+[1.458s] Installing realsense_rear_right_publisher_node script to /home/user/bunker_ws/install/bunker_core/lib/bunker_core
+[1.458s] Installing realsense_right_publisher_node script to /home/user/bunker_ws/install/bunker_core/lib/bunker_core
+[1.458s] Installing realsense_top_left_publisher_node script to /home/user/bunker_ws/install/bunker_core/lib/bunker_core
+[1.458s] Installing realsense_top_right_publisher_node script to /home/user/bunker_ws/install/bunker_core/lib/bunker_core
+[1.458s] Installing realsense_trailer_rear_publisher_node script to /home/user/bunker_ws/install/bunker_core/lib/bunker_core
+[1.459s] Installing robot_controller_node script to /home/user/bunker_ws/install/bunker_core/lib/bunker_core
+[1.459s] Installing robot_teleop_node script to /home/user/bunker_ws/install/bunker_core/lib/bunker_core
+[1.459s] Installing stanlynavigation_node script to /home/user/bunker_ws/install/bunker_core/lib/bunker_core
+[1.459s] Installing stanlynavigation_node_dodging script to /home/user/bunker_ws/install/bunker_core/lib/bunker_core
+[1.459s] Installing stanlynavigation_node_original script to /home/user/bunker_ws/install/bunker_core/lib/bunker_core
+[1.459s] Installing stanlynavigation_node_original_abd script to /home/user/bunker_ws/install/bunker_core/lib/bunker_core
+[1.459s] writing list of installed files to '/home/user/bunker_ws/build/bunker_core/install.log'
+[1.474s] Invoked command in '/home/user/bunker_ws/src/bunker_core' returned '0': PYTHONPATH=/home/user/bunker_ws/build/bunker_core/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/user/bunker_ws/install/bunker_core/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/bunker_core build --build-base /home/user/bunker_ws/build/bunker_core/build install --record /home/user/bunker_ws/build/bunker_core/install.log --install-scripts $base/lib/bunker_core --single-version-externally-managed install_data --force

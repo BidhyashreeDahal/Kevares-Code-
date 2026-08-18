@@ -1,0 +1,301 @@
+[0.016s] Invoking command in '/home/user/bunker_ws/build/bunker_msgs': CMAKE_PREFIX_PATH=/home/user/bunker_ws/install/yolov_ros:/home/user/bunker_ws/install/bunker_core:/home/user/ros2_ws/install/vaughan_pilot:/home/user/ros2_ws/install/teleoperations:/home/user/ros2_ws/install/abd_package:/home/user/abd_ws_2/install/yolov_ros:/home/user/abd_ws_2/install/tests:/home/user/ros2_ws/src/install/vaughan_pilot:/home/user/ros2_ws/src/install/teleoperations:/home/user/ros2_ws/src/install/abd_package:/opt/ros/humble:${CMAKE_PREFIX_PATH} /usr/bin/cmake /home/user/bunker_ws/src/bunker_ros2/bunker_msgs -DCMAKE_INSTALL_PREFIX=/home/user/bunker_ws/install/bunker_msgs
+[0.176s] -- The C compiler identification is GNU 11.4.0
+[0.289s] -- The CXX compiler identification is GNU 11.4.0
+[0.295s] -- Detecting C compiler ABI info
+[0.342s] -- Detecting C compiler ABI info - done
+[0.346s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.347s] -- Detecting C compile features
+[0.347s] -- Detecting C compile features - done
+[0.349s] -- Detecting CXX compiler ABI info
+[0.400s] -- Detecting CXX compiler ABI info - done
+[0.405s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.405s] -- Detecting CXX compile features
+[0.406s] -- Detecting CXX compile features - done
+[0.410s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.628s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.706s] -- Found builtin_interfaces: 1.2.2 (/opt/ros/humble/share/builtin_interfaces/cmake)
+[0.737s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.742s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.750s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.761s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.774s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.791s] -- Found rosidl_default_generators: 1.2.1 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+[0.803s] -- Found std_msgs: 4.9.1 (/opt/ros/humble/share/std_msgs/cmake)
+[0.988s] -- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+[1.226s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.311s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.325s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") 
+[1.326s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[1.345s] -- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") 
+[1.345s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[1.345s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+[1.345s] -- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so
+[1.360s] -- Found PythonExtra: .so  
+[1.434s] -- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[1.455s] -- Added test 'copyright' to check source files copyright and LICENSE
+[1.457s] -- Added test 'lint_cmake' to check CMake code style
+[1.457s] -- Added test 'xmllint' to check XML markup files
+[1.459s] -- Configuring done
+[1.476s] -- Generating done
+[1.482s] -- Build files have been written to: /home/user/bunker_ws/build/bunker_msgs
+[1.487s] Invoked command in '/home/user/bunker_ws/build/bunker_msgs' returned '0': CMAKE_PREFIX_PATH=/home/user/bunker_ws/install/yolov_ros:/home/user/bunker_ws/install/bunker_core:/home/user/ros2_ws/install/vaughan_pilot:/home/user/ros2_ws/install/teleoperations:/home/user/ros2_ws/install/abd_package:/home/user/abd_ws_2/install/yolov_ros:/home/user/abd_ws_2/install/tests:/home/user/ros2_ws/src/install/vaughan_pilot:/home/user/ros2_ws/src/install/teleoperations:/home/user/ros2_ws/src/install/abd_package:/opt/ros/humble:${CMAKE_PREFIX_PATH} /usr/bin/cmake /home/user/bunker_ws/src/bunker_ros2/bunker_msgs -DCMAKE_INSTALL_PREFIX=/home/user/bunker_ws/install/bunker_msgs
+[1.488s] Invoking command in '/home/user/bunker_ws/build/bunker_msgs': CMAKE_PREFIX_PATH=/home/user/bunker_ws/install/yolov_ros:/home/user/bunker_ws/install/bunker_core:/home/user/ros2_ws/install/vaughan_pilot:/home/user/ros2_ws/install/teleoperations:/home/user/ros2_ws/install/abd_package:/home/user/abd_ws_2/install/yolov_ros:/home/user/abd_ws_2/install/tests:/home/user/ros2_ws/src/install/vaughan_pilot:/home/user/ros2_ws/src/install/teleoperations:/home/user/ros2_ws/src/install/abd_package:/opt/ros/humble:${CMAKE_PREFIX_PATH} /usr/bin/cmake --build /home/user/bunker_ws/build/bunker_msgs -- -j24 -l24
+[1.513s] [  2%] [34m[1mGenerating C code for ROS interfaces[0m
+[1.519s] [  4%] [34m[1mGenerating Rust code for ROS interfaces[0m
+[1.520s] [  6%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[1.523s] [  6%] Built target ament_cmake_python_copy_bunker_msgs
+[1.657s] running egg_info
+[1.657s] creating bunker_msgs.egg-info
+[1.667s] writing bunker_msgs.egg-info/PKG-INFO
+[1.667s] writing dependency_links to bunker_msgs.egg-info/dependency_links.txt
+[1.667s] writing top-level names to bunker_msgs.egg-info/top_level.txt
+[1.667s] writing manifest file 'bunker_msgs.egg-info/SOURCES.txt'
+[1.705s] [  6%] Built target bunker_msgs__rs
+[1.742s] [  6%] Built target bunker_msgs__cpp
+[1.746s] [  8%] [32mBuilding C object CMakeFiles/bunker_msgs__rosidl_generator_c.dir/rosidl_generator_c/bunker_msgs/msg/detail/bunker_actuator_state__functions.c.o[0m
+[1.747s] [ 10%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[1.747s] [ 12%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[1.747s] [ 16%] [32mBuilding C object CMakeFiles/bunker_msgs__rosidl_generator_c.dir/rosidl_generator_c/bunker_msgs/msg/detail/bunker_rc_state__functions.c.o[0m
+[1.747s] [ 16%] [32mBuilding C object CMakeFiles/bunker_msgs__rosidl_generator_c.dir/rosidl_generator_c/bunker_msgs/msg/detail/bunker_status__functions.c.o[0m
+[1.749s] [ 18%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[1.791s] [ 20%] [32m[1mLinking C shared library libbunker_msgs__rosidl_generator_c.so[0m
+[1.797s] reading manifest file 'bunker_msgs.egg-info/SOURCES.txt'
+[1.797s] writing manifest file 'bunker_msgs.egg-info/SOURCES.txt'
+[1.815s] [ 20%] Built target ament_cmake_python_build_bunker_msgs_egg
+[1.816s] [ 20%] Built target bunker_msgs__rosidl_generator_c
+[1.822s] [ 22%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[1.822s] [ 25%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[1.823s] [ 27%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[1.935s] [ 29%] [32mBuilding CXX object CMakeFiles/bunker_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/bunker_msgs/msg/bunker_actuator_state__type_support.cpp.o[0m
+[1.935s] [ 31%] [32mBuilding CXX object CMakeFiles/bunker_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/bunker_msgs/msg/bunker_status__type_support.cpp.o[0m
+[1.937s] [ 33%] [32mBuilding CXX object CMakeFiles/bunker_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/bunker_msgs/msg/bunker_rc_state__type_support.cpp.o[0m
+[1.948s] [ 35%] [32mBuilding CXX object CMakeFiles/bunker_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/bunker_msgs/msg/detail/bunker_actuator_state__type_support.cpp.o[0m
+[1.948s] [ 39%] [32mBuilding CXX object CMakeFiles/bunker_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/bunker_msgs/msg/detail/bunker_status__type_support.cpp.o[0m
+[1.948s] [ 39%] [32mBuilding CXX object CMakeFiles/bunker_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/bunker_msgs/msg/detail/bunker_rc_state__type_support.cpp.o[0m
+[1.958s] [ 43%] [32mBuilding CXX object CMakeFiles/bunker_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/bunker_msgs/msg/detail/dds_fastrtps/bunker_actuator_state__type_support.cpp.o[0m
+[1.958s] [ 43%] [32mBuilding CXX object CMakeFiles/bunker_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/bunker_msgs/msg/detail/dds_fastrtps/bunker_rc_state__type_support.cpp.o[0m
+[1.960s] [ 45%] [32mBuilding CXX object CMakeFiles/bunker_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/bunker_msgs/msg/detail/dds_fastrtps/bunker_status__type_support.cpp.o[0m
+[2.009s] [ 47%] [32mBuilding CXX object CMakeFiles/bunker_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/bunker_msgs/msg/bunker_status__type_support.cpp.o[0m
+[2.010s] [ 52%] [32mBuilding CXX object CMakeFiles/bunker_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/bunker_msgs/msg/bunker_rc_state__type_support.cpp.o[0m
+[2.010s] [ 52%] [32mBuilding CXX object CMakeFiles/bunker_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/bunker_msgs/msg/bunker_actuator_state__type_support.cpp.o[0m
+[2.028s] [ 56%] [32mBuilding C object CMakeFiles/bunker_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/bunker_msgs/msg/detail/bunker_rc_state__type_support.c.o[0m
+[2.028s] [ 56%] [32mBuilding C object CMakeFiles/bunker_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/bunker_msgs/msg/detail/bunker_actuator_state__type_support.c.o[0m
+[2.029s] [ 58%] [32mBuilding C object CMakeFiles/bunker_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/bunker_msgs/msg/detail/bunker_status__type_support.c.o[0m
+[2.032s] [ 60%] [32m[1mLinking CXX shared library libbunker_msgs__rosidl_typesupport_c.so[0m
+[2.038s] [ 62%] [32mBuilding CXX object CMakeFiles/bunker_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/bunker_msgs/msg/detail/bunker_rc_state__type_support_c.cpp.o[0m
+[2.039s] [ 64%] [32mBuilding CXX object CMakeFiles/bunker_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/bunker_msgs/msg/detail/bunker_status__type_support_c.cpp.o[0m
+[2.040s] [ 66%] [32mBuilding CXX object CMakeFiles/bunker_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/bunker_msgs/msg/detail/bunker_actuator_state__type_support_c.cpp.o[0m
+[2.056s] [ 68%] [32m[1mLinking C shared library libbunker_msgs__rosidl_typesupport_introspection_c.so[0m
+[2.059s] [ 68%] Built target bunker_msgs__rosidl_typesupport_c
+[2.081s] [ 68%] Built target bunker_msgs__rosidl_typesupport_introspection_c
+[2.168s] [ 70%] [32m[1mLinking CXX shared library libbunker_msgs__rosidl_typesupport_cpp.so[0m
+[2.195s] [ 70%] Built target bunker_msgs__rosidl_typesupport_cpp
+[2.217s] [ 72%] [32m[1mLinking CXX shared library libbunker_msgs__rosidl_typesupport_fastrtps_c.so[0m
+[2.232s] [ 75%] [32m[1mLinking CXX shared library libbunker_msgs__rosidl_typesupport_introspection_cpp.so[0m
+[2.233s] [ 77%] [32m[1mLinking CXX shared library libbunker_msgs__rosidl_typesupport_fastrtps_cpp.so[0m
+[2.261s] [ 77%] Built target bunker_msgs__rosidl_typesupport_fastrtps_c
+[2.276s] [ 77%] Built target bunker_msgs__rosidl_typesupport_introspection_cpp
+[2.279s] [ 77%] Built target bunker_msgs__rosidl_typesupport_fastrtps_cpp
+[2.291s] [ 77%] Built target bunker_msgs
+[2.302s] [ 79%] [34m[1mGenerating Python code for ROS interfaces[0m
+[2.617s] [ 79%] Built target bunker_msgs__py
+[2.630s] [ 81%] [32mBuilding C object CMakeFiles/bunker_msgs__rosidl_generator_py.dir/rosidl_generator_py/bunker_msgs/msg/_bunker_status_s.c.o[0m
+[2.631s] [ 83%] [32mBuilding C object CMakeFiles/bunker_msgs__rosidl_generator_py.dir/rosidl_generator_py/bunker_msgs/msg/_bunker_actuator_state_s.c.o[0m
+[2.631s] [ 85%] [32mBuilding C object CMakeFiles/bunker_msgs__rosidl_generator_py.dir/rosidl_generator_py/bunker_msgs/msg/_bunker_rc_state_s.c.o[0m
+[2.707s] [ 87%] [32m[1mLinking C shared library rosidl_generator_py/bunker_msgs/libbunker_msgs__rosidl_generator_py.so[0m
+[2.732s] [ 87%] Built target bunker_msgs__rosidl_generator_py
+[2.745s] [ 89%] [32mBuilding C object CMakeFiles/bunker_msgs__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/bunker_msgs/_bunker_msgs_s.ep.rosidl_typesupport_c.c.o[0m
+[2.745s] [ 91%] [32mBuilding C object CMakeFiles/bunker_msgs__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/bunker_msgs/_bunker_msgs_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[2.745s] [ 93%] [32mBuilding C object CMakeFiles/bunker_msgs__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/bunker_msgs/_bunker_msgs_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[2.796s] [ 95%] [32m[1mLinking C shared library rosidl_generator_py/bunker_msgs/bunker_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so[0m
+[2.798s] [ 97%] [32m[1mLinking C shared library rosidl_generator_py/bunker_msgs/bunker_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so[0m
+[2.801s] [100%] [32m[1mLinking C shared library rosidl_generator_py/bunker_msgs/bunker_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so[0m
+[2.824s] [100%] Built target bunker_msgs__rosidl_typesupport_c__pyext
+[2.824s] [100%] Built target bunker_msgs__rosidl_typesupport_introspection_c__pyext
+[2.824s] [100%] Built target bunker_msgs__rosidl_typesupport_fastrtps_c__pyext
+[2.832s] Invoked command in '/home/user/bunker_ws/build/bunker_msgs' returned '0': CMAKE_PREFIX_PATH=/home/user/bunker_ws/install/yolov_ros:/home/user/bunker_ws/install/bunker_core:/home/user/ros2_ws/install/vaughan_pilot:/home/user/ros2_ws/install/teleoperations:/home/user/ros2_ws/install/abd_package:/home/user/abd_ws_2/install/yolov_ros:/home/user/abd_ws_2/install/tests:/home/user/ros2_ws/src/install/vaughan_pilot:/home/user/ros2_ws/src/install/teleoperations:/home/user/ros2_ws/src/install/abd_package:/opt/ros/humble:${CMAKE_PREFIX_PATH} /usr/bin/cmake --build /home/user/bunker_ws/build/bunker_msgs -- -j24 -l24
+[2.833s] Invoking command in '/home/user/bunker_ws/build/bunker_msgs': CMAKE_PREFIX_PATH=/home/user/bunker_ws/install/yolov_ros:/home/user/bunker_ws/install/bunker_core:/home/user/ros2_ws/install/vaughan_pilot:/home/user/ros2_ws/install/teleoperations:/home/user/ros2_ws/install/abd_package:/home/user/abd_ws_2/install/yolov_ros:/home/user/abd_ws_2/install/tests:/home/user/ros2_ws/src/install/vaughan_pilot:/home/user/ros2_ws/src/install/teleoperations:/home/user/ros2_ws/src/install/abd_package:/opt/ros/humble:${CMAKE_PREFIX_PATH} /usr/bin/cmake --install /home/user/bunker_ws/build/bunker_msgs
+[2.838s] -- Install configuration: ""
+[2.838s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/share/ament_index/resource_index/rosidl_interfaces/bunker_msgs
+[2.838s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs
+[2.838s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs/msg
+[2.838s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs/msg/detail
+[2.838s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs/msg/detail/bunker_rc_state__struct.h
+[2.838s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs/msg/detail/bunker_rc_state__functions.h
+[2.838s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs/msg/detail/bunker_actuator_state__struct.h
+[2.838s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs/msg/detail/bunker_actuator_state__functions.c
+[2.838s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs/msg/detail/bunker_actuator_state__functions.h
+[2.839s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs/msg/detail/bunker_status__type_support.h
+[2.839s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs/msg/detail/bunker_status__functions.c
+[2.839s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs/msg/detail/bunker_status__struct.h
+[2.839s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs/msg/detail/bunker_rc_state__type_support.h
+[2.839s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs/msg/detail/bunker_rc_state__functions.c
+[2.839s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs/msg/detail/bunker_actuator_state__type_support.h
+[2.839s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs/msg/detail/bunker_status__functions.h
+[2.839s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs/msg/bunker_rc_state.h
+[2.839s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs/msg/bunker_status.h
+[2.839s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs/msg/bunker_actuator_state.h
+[2.839s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs/msg/rosidl_generator_c__visibility_control.h
+[2.839s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/share/bunker_msgs/environment/library_path.sh
+[2.839s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/share/bunker_msgs/environment/library_path.dsv
+[2.839s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/lib/libbunker_msgs__rosidl_generator_c.so
+[2.839s] -- Set runtime path of "/home/user/bunker_ws/install/bunker_msgs/lib/libbunker_msgs__rosidl_generator_c.so" to ""
+[2.839s] -- Up-to-date: /home/user/bunker_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs
+[2.839s] -- Up-to-date: /home/user/bunker_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs/msg
+[2.840s] -- Up-to-date: /home/user/bunker_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs/msg/detail
+[2.840s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs/msg/detail/bunker_actuator_state__rosidl_typesupport_fastrtps_c.h
+[2.840s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs/msg/detail/bunker_status__rosidl_typesupport_fastrtps_c.h
+[2.840s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs/msg/detail/bunker_rc_state__rosidl_typesupport_fastrtps_c.h
+[2.840s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[2.840s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/lib/libbunker_msgs__rosidl_typesupport_fastrtps_c.so
+[2.840s] -- Set runtime path of "/home/user/bunker_ws/install/bunker_msgs/lib/libbunker_msgs__rosidl_typesupport_fastrtps_c.so" to ""
+[2.840s] -- Up-to-date: /home/user/bunker_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs
+[2.840s] -- Up-to-date: /home/user/bunker_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs/msg
+[2.840s] -- Up-to-date: /home/user/bunker_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs/msg/detail
+[2.840s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs/msg/detail/bunker_rc_state__traits.hpp
+[2.840s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs/msg/detail/bunker_actuator_state__struct.hpp
+[2.840s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs/msg/detail/bunker_actuator_state__traits.hpp
+[2.840s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs/msg/detail/bunker_status__struct.hpp
+[2.840s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs/msg/detail/bunker_actuator_state__type_support.hpp
+[2.840s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs/msg/detail/bunker_rc_state__struct.hpp
+[2.841s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs/msg/detail/bunker_status__builder.hpp
+[2.841s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs/msg/detail/bunker_status__traits.hpp
+[2.841s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs/msg/detail/bunker_actuator_state__builder.hpp
+[2.841s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs/msg/detail/bunker_rc_state__builder.hpp
+[2.841s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs/msg/detail/bunker_rc_state__type_support.hpp
+[2.841s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs/msg/detail/bunker_status__type_support.hpp
+[2.841s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs/msg/bunker_rc_state.hpp
+[2.841s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs/msg/rosidl_generator_cpp__visibility_control.hpp
+[2.841s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs/msg/bunker_actuator_state.hpp
+[2.841s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs/msg/bunker_status.hpp
+[2.841s] -- Up-to-date: /home/user/bunker_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs
+[2.841s] -- Up-to-date: /home/user/bunker_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs/msg
+[2.841s] -- Up-to-date: /home/user/bunker_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs/msg/detail
+[2.841s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs/msg/detail/bunker_status__rosidl_typesupport_fastrtps_cpp.hpp
+[2.841s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs/msg/detail/bunker_rc_state__rosidl_typesupport_fastrtps_cpp.hpp
+[2.841s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs/msg/detail/dds_fastrtps
+[2.842s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs/msg/detail/bunker_actuator_state__rosidl_typesupport_fastrtps_cpp.hpp
+[2.842s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[2.842s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/lib/libbunker_msgs__rosidl_typesupport_fastrtps_cpp.so
+[2.842s] -- Set runtime path of "/home/user/bunker_ws/install/bunker_msgs/lib/libbunker_msgs__rosidl_typesupport_fastrtps_cpp.so" to ""
+[2.842s] -- Up-to-date: /home/user/bunker_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs
+[2.842s] -- Up-to-date: /home/user/bunker_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs/msg
+[2.842s] -- Up-to-date: /home/user/bunker_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs/msg/detail
+[2.842s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs/msg/detail/bunker_actuator_state__type_support.c
+[2.842s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs/msg/detail/bunker_status__type_support.c
+[2.842s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs/msg/detail/bunker_rc_state__rosidl_typesupport_introspection_c.h
+[2.842s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs/msg/detail/bunker_actuator_state__rosidl_typesupport_introspection_c.h
+[2.842s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs/msg/detail/bunker_status__rosidl_typesupport_introspection_c.h
+[2.842s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs/msg/detail/bunker_rc_state__type_support.c
+[2.842s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[2.842s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/lib/libbunker_msgs__rosidl_typesupport_introspection_c.so
+[2.842s] -- Set runtime path of "/home/user/bunker_ws/install/bunker_msgs/lib/libbunker_msgs__rosidl_typesupport_introspection_c.so" to ""
+[2.842s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/lib/libbunker_msgs__rosidl_typesupport_c.so
+[2.842s] -- Set runtime path of "/home/user/bunker_ws/install/bunker_msgs/lib/libbunker_msgs__rosidl_typesupport_c.so" to ""
+[2.842s] -- Up-to-date: /home/user/bunker_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs
+[2.842s] -- Up-to-date: /home/user/bunker_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs/msg
+[2.842s] -- Up-to-date: /home/user/bunker_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs/msg/detail
+[2.842s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs/msg/detail/bunker_rc_state__type_support.cpp
+[2.842s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs/msg/detail/bunker_rc_state__rosidl_typesupport_introspection_cpp.hpp
+[2.842s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs/msg/detail/bunker_status__rosidl_typesupport_introspection_cpp.hpp
+[2.843s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs/msg/detail/bunker_actuator_state__type_support.cpp
+[2.843s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs/msg/detail/bunker_status__type_support.cpp
+[2.843s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/include/bunker_msgs/bunker_msgs/msg/detail/bunker_actuator_state__rosidl_typesupport_introspection_cpp.hpp
+[2.843s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/lib/libbunker_msgs__rosidl_typesupport_introspection_cpp.so
+[2.843s] -- Set runtime path of "/home/user/bunker_ws/install/bunker_msgs/lib/libbunker_msgs__rosidl_typesupport_introspection_cpp.so" to ""
+[2.843s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/lib/libbunker_msgs__rosidl_typesupport_cpp.so
+[2.843s] -- Set runtime path of "/home/user/bunker_ws/install/bunker_msgs/lib/libbunker_msgs__rosidl_typesupport_cpp.so" to ""
+[2.843s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/share/bunker_msgs/environment/pythonpath.sh
+[2.843s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/share/bunker_msgs/environment/pythonpath.dsv
+[2.843s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/local/lib/python3.10/dist-packages/bunker_msgs-0.1.0-py3.10.egg-info
+[2.843s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/local/lib/python3.10/dist-packages/bunker_msgs-0.1.0-py3.10.egg-info/PKG-INFO
+[2.843s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/local/lib/python3.10/dist-packages/bunker_msgs-0.1.0-py3.10.egg-info/dependency_links.txt
+[2.843s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/local/lib/python3.10/dist-packages/bunker_msgs-0.1.0-py3.10.egg-info/SOURCES.txt
+[2.843s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/local/lib/python3.10/dist-packages/bunker_msgs-0.1.0-py3.10.egg-info/top_level.txt
+[2.843s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/local/lib/python3.10/dist-packages/bunker_msgs
+[2.843s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/local/lib/python3.10/dist-packages/bunker_msgs/_bunker_msgs_s.ep.rosidl_typesupport_fastrtps_c.c
+[2.843s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/local/lib/python3.10/dist-packages/bunker_msgs/msg
+[2.843s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/local/lib/python3.10/dist-packages/bunker_msgs/msg/_bunker_status_s.c
+[2.843s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/local/lib/python3.10/dist-packages/bunker_msgs/msg/_bunker_rc_state_s.c
+[2.843s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/local/lib/python3.10/dist-packages/bunker_msgs/msg/_bunker_actuator_state.py
+[2.843s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/local/lib/python3.10/dist-packages/bunker_msgs/msg/_bunker_actuator_state_s.c
+[2.843s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/local/lib/python3.10/dist-packages/bunker_msgs/msg/_bunker_rc_state.py
+[2.843s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/local/lib/python3.10/dist-packages/bunker_msgs/msg/_bunker_status.py
+[2.843s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/local/lib/python3.10/dist-packages/bunker_msgs/msg/__init__.py
+[2.843s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/local/lib/python3.10/dist-packages/bunker_msgs/libbunker_msgs__rosidl_generator_py.so
+[2.843s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/local/lib/python3.10/dist-packages/bunker_msgs/bunker_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[2.843s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/local/lib/python3.10/dist-packages/bunker_msgs/_bunker_msgs_s.ep.rosidl_typesupport_introspection_c.c
+[2.843s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/local/lib/python3.10/dist-packages/bunker_msgs/bunker_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[2.843s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/local/lib/python3.10/dist-packages/bunker_msgs/__init__.py
+[2.843s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/local/lib/python3.10/dist-packages/bunker_msgs/_bunker_msgs_s.ep.rosidl_typesupport_c.c
+[2.843s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/local/lib/python3.10/dist-packages/bunker_msgs/bunker_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[2.869s] Listing '/home/user/bunker_ws/install/bunker_msgs/local/lib/python3.10/dist-packages/bunker_msgs'...
+[2.869s] Compiling '/home/user/bunker_ws/install/bunker_msgs/local/lib/python3.10/dist-packages/bunker_msgs/__init__.py'...
+[2.869s] Listing '/home/user/bunker_ws/install/bunker_msgs/local/lib/python3.10/dist-packages/bunker_msgs/msg'...
+[2.869s] Compiling '/home/user/bunker_ws/install/bunker_msgs/local/lib/python3.10/dist-packages/bunker_msgs/msg/__init__.py'...
+[2.869s] Compiling '/home/user/bunker_ws/install/bunker_msgs/local/lib/python3.10/dist-packages/bunker_msgs/msg/_bunker_actuator_state.py'...
+[2.869s] Compiling '/home/user/bunker_ws/install/bunker_msgs/local/lib/python3.10/dist-packages/bunker_msgs/msg/_bunker_rc_state.py'...
+[2.869s] Compiling '/home/user/bunker_ws/install/bunker_msgs/local/lib/python3.10/dist-packages/bunker_msgs/msg/_bunker_status.py'...
+[2.871s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/local/lib/python3.10/dist-packages/bunker_msgs/bunker_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[2.871s] -- Set runtime path of "/home/user/bunker_ws/install/bunker_msgs/local/lib/python3.10/dist-packages/bunker_msgs/bunker_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so" to ""
+[2.871s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/local/lib/python3.10/dist-packages/bunker_msgs/bunker_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[2.871s] -- Set runtime path of "/home/user/bunker_ws/install/bunker_msgs/local/lib/python3.10/dist-packages/bunker_msgs/bunker_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so" to ""
+[2.871s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/local/lib/python3.10/dist-packages/bunker_msgs/bunker_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[2.871s] -- Set runtime path of "/home/user/bunker_ws/install/bunker_msgs/local/lib/python3.10/dist-packages/bunker_msgs/bunker_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so" to ""
+[2.871s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/lib/libbunker_msgs__rosidl_generator_py.so
+[2.871s] -- Set runtime path of "/home/user/bunker_ws/install/bunker_msgs/lib/libbunker_msgs__rosidl_generator_py.so" to ""
+[2.871s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/share/ament_index/resource_index/rust_packages/bunker_msgs
+[2.871s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/share/bunker_msgs/rust
+[2.872s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/share/bunker_msgs/rust/build.rs
+[2.872s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/share/bunker_msgs/rust/src
+[2.872s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/share/bunker_msgs/rust/src/msg
+[2.872s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/share/bunker_msgs/rust/src/msg/rmw.rs
+[2.872s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/share/bunker_msgs/rust/src/lib.rs
+[2.872s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/share/bunker_msgs/rust/src/msg.rs
+[2.872s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/share/bunker_msgs/rust/Cargo.toml
+[2.872s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/share/bunker_msgs/msg/BunkerActuatorState.idl
+[2.872s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/share/bunker_msgs/msg/BunkerRCState.idl
+[2.872s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/share/bunker_msgs/msg/BunkerStatus.idl
+[2.872s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/share/bunker_msgs/msg/BunkerActuatorState.msg
+[2.872s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/share/bunker_msgs/msg/BunkerRCState.msg
+[2.872s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/share/bunker_msgs/msg/BunkerStatus.msg
+[2.872s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/share/ament_index/resource_index/package_run_dependencies/bunker_msgs
+[2.872s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/share/ament_index/resource_index/parent_prefix_path/bunker_msgs
+[2.872s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/share/bunker_msgs/environment/ament_prefix_path.sh
+[2.872s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/share/bunker_msgs/environment/ament_prefix_path.dsv
+[2.872s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/share/bunker_msgs/environment/path.sh
+[2.872s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/share/bunker_msgs/environment/path.dsv
+[2.872s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/share/bunker_msgs/local_setup.bash
+[2.872s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/share/bunker_msgs/local_setup.sh
+[2.872s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/share/bunker_msgs/local_setup.zsh
+[2.872s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/share/bunker_msgs/local_setup.dsv
+[2.872s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/share/bunker_msgs/package.dsv
+[2.872s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/share/ament_index/resource_index/packages/bunker_msgs
+[2.872s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/share/bunker_msgs/cmake/export_bunker_msgs__rosidl_generator_cExport.cmake
+[2.873s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/share/bunker_msgs/cmake/export_bunker_msgs__rosidl_generator_cExport-noconfig.cmake
+[2.873s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/share/bunker_msgs/cmake/export_bunker_msgs__rosidl_typesupport_fastrtps_cExport.cmake
+[2.873s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/share/bunker_msgs/cmake/export_bunker_msgs__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[2.873s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/share/bunker_msgs/cmake/export_bunker_msgs__rosidl_generator_cppExport.cmake
+[2.873s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/share/bunker_msgs/cmake/export_bunker_msgs__rosidl_typesupport_fastrtps_cppExport.cmake
+[2.873s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/share/bunker_msgs/cmake/export_bunker_msgs__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[2.873s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/share/bunker_msgs/cmake/bunker_msgs__rosidl_typesupport_introspection_cExport.cmake
+[2.873s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/share/bunker_msgs/cmake/bunker_msgs__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[2.873s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/share/bunker_msgs/cmake/bunker_msgs__rosidl_typesupport_cExport.cmake
+[2.873s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/share/bunker_msgs/cmake/bunker_msgs__rosidl_typesupport_cExport-noconfig.cmake
+[2.873s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/share/bunker_msgs/cmake/bunker_msgs__rosidl_typesupport_introspection_cppExport.cmake
+[2.873s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/share/bunker_msgs/cmake/bunker_msgs__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[2.873s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/share/bunker_msgs/cmake/bunker_msgs__rosidl_typesupport_cppExport.cmake
+[2.873s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/share/bunker_msgs/cmake/bunker_msgs__rosidl_typesupport_cppExport-noconfig.cmake
+[2.873s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/share/bunker_msgs/cmake/export_bunker_msgs__rosidl_generator_pyExport.cmake
+[2.873s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/share/bunker_msgs/cmake/export_bunker_msgs__rosidl_generator_pyExport-noconfig.cmake
+[2.873s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/share/bunker_msgs/cmake/rosidl_cmake-extras.cmake
+[2.873s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/share/bunker_msgs/cmake/ament_cmake_export_dependencies-extras.cmake
+[2.873s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/share/bunker_msgs/cmake/ament_cmake_export_include_directories-extras.cmake
+[2.873s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/share/bunker_msgs/cmake/ament_cmake_export_libraries-extras.cmake
+[2.873s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/share/bunker_msgs/cmake/ament_cmake_export_targets-extras.cmake
+[2.873s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/share/bunker_msgs/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[2.873s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/share/bunker_msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[2.873s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/share/bunker_msgs/cmake/bunker_msgsConfig.cmake
+[2.873s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/share/bunker_msgs/cmake/bunker_msgsConfig-version.cmake
+[2.874s] -- Installing: /home/user/bunker_ws/install/bunker_msgs/share/bunker_msgs/package.xml
+[2.875s] Invoked command in '/home/user/bunker_ws/build/bunker_msgs' returned '0': CMAKE_PREFIX_PATH=/home/user/bunker_ws/install/yolov_ros:/home/user/bunker_ws/install/bunker_core:/home/user/ros2_ws/install/vaughan_pilot:/home/user/ros2_ws/install/teleoperations:/home/user/ros2_ws/install/abd_package:/home/user/abd_ws_2/install/yolov_ros:/home/user/abd_ws_2/install/tests:/home/user/ros2_ws/src/install/vaughan_pilot:/home/user/ros2_ws/src/install/teleoperations:/home/user/ros2_ws/src/install/abd_package:/opt/ros/humble:${CMAKE_PREFIX_PATH} /usr/bin/cmake --install /home/user/bunker_ws/build/bunker_msgs

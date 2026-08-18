@@ -1,0 +1,55 @@
+[0.815s] Invoking command in '/home/user/bunker_ws/build/bunker_core': PYTHONPATH=/home/user/bunker_ws/build/bunker_core/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/user/bunker_ws/install/bunker_core/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/user/bunker_ws/build/bunker_core/build --no-deps symlink_data
+[1.032s] running develop
+[1.182s] running egg_info
+[1.182s] creating bunker_core.egg-info
+[1.192s] writing bunker_core.egg-info/PKG-INFO
+[1.193s] writing dependency_links to bunker_core.egg-info/dependency_links.txt
+[1.193s] writing entry points to bunker_core.egg-info/entry_points.txt
+[1.193s] writing requirements to bunker_core.egg-info/requires.txt
+[1.193s] writing top-level names to bunker_core.egg-info/top_level.txt
+[1.193s] writing manifest file 'bunker_core.egg-info/SOURCES.txt'
+[1.361s] reading manifest file 'bunker_core.egg-info/SOURCES.txt'
+[1.362s] writing manifest file 'bunker_core.egg-info/SOURCES.txt'
+[1.385s] running build_ext
+[1.385s] Creating /home/user/bunker_ws/install/bunker_core/lib/python3.10/site-packages/bunker-core.egg-link (link to .)
+[1.386s] Installing IMU_node script to /home/user/bunker_ws/install/bunker_core/lib/bunker_core
+[1.386s] Installing can_feedback_node script to /home/user/bunker_ws/install/bunker_core/lib/bunker_core
+[1.386s] Installing cargo_path_perimeter_node script to /home/user/bunker_ws/install/bunker_core/lib/bunker_core
+[1.386s] Installing collision_avoidance_node script to /home/user/bunker_ws/install/bunker_core/lib/bunker_core
+[1.386s] Installing collision_avoidance_node_abd script to /home/user/bunker_ws/install/bunker_core/lib/bunker_core
+[1.386s] Installing discord_status_test_node script to /home/user/bunker_ws/install/bunker_core/lib/bunker_core
+[1.386s] Installing discord_zigzag_test_node script to /home/user/bunker_ws/install/bunker_core/lib/bunker_core
+[1.386s] Installing dodging_node script to /home/user/bunker_ws/install/bunker_core/lib/bunker_core
+[1.387s] Installing gps_node script to /home/user/bunker_ws/install/bunker_core/lib/bunker_core
+[1.387s] Installing gps_subscriber_node script to /home/user/bunker_ws/install/bunker_core/lib/bunker_core
+[1.387s] Installing multi_cam_collision_avoidance script to /home/user/bunker_ws/install/bunker_core/lib/bunker_core
+[1.387s] Installing navigation_node script to /home/user/bunker_ws/install/bunker_core/lib/bunker_core
+[1.387s] Installing obstacle_stop_node script to /home/user/bunker_ws/install/bunker_core/lib/bunker_core
+[1.387s] Installing path_generator_node script to /home/user/bunker_ws/install/bunker_core/lib/bunker_core
+[1.387s] Installing path_generator_node_abd script to /home/user/bunker_ws/install/bunker_core/lib/bunker_core
+[1.387s] Installing path_generator_node_original script to /home/user/bunker_ws/install/bunker_core/lib/bunker_core
+[1.387s] Installing path_perimeter_node script to /home/user/bunker_ws/install/bunker_core/lib/bunker_core
+[1.387s] Installing path_planning_node script to /home/user/bunker_ws/install/bunker_core/lib/bunker_core
+[1.387s] Installing pose_calculator_node script to /home/user/bunker_ws/install/bunker_core/lib/bunker_core
+[1.387s] Installing realsense_left_publisher_node script to /home/user/bunker_ws/install/bunker_core/lib/bunker_core
+[1.388s] Installing realsense_publisher_node script to /home/user/bunker_ws/install/bunker_core/lib/bunker_core
+[1.388s] Installing realsense_rear_left_publisher_node script to /home/user/bunker_ws/install/bunker_core/lib/bunker_core
+[1.388s] Installing realsense_rear_right_publisher_node script to /home/user/bunker_ws/install/bunker_core/lib/bunker_core
+[1.388s] Installing realsense_right_publisher_node script to /home/user/bunker_ws/install/bunker_core/lib/bunker_core
+[1.388s] Installing realsense_top_left_publisher_node script to /home/user/bunker_ws/install/bunker_core/lib/bunker_core
+[1.388s] Installing realsense_top_right_publisher_node script to /home/user/bunker_ws/install/bunker_core/lib/bunker_core
+[1.388s] Installing realsense_trailer_rear_publisher_node script to /home/user/bunker_ws/install/bunker_core/lib/bunker_core
+[1.388s] Installing robot_controller_node script to /home/user/bunker_ws/install/bunker_core/lib/bunker_core
+[1.388s] Installing robot_teleop_node script to /home/user/bunker_ws/install/bunker_core/lib/bunker_core
+[1.388s] Installing stanlynavigation_node script to /home/user/bunker_ws/install/bunker_core/lib/bunker_core
+[1.388s] Installing stanlynavigation_node_dodging script to /home/user/bunker_ws/install/bunker_core/lib/bunker_core
+[1.388s] Installing stanlynavigation_node_original script to /home/user/bunker_ws/install/bunker_core/lib/bunker_core
+[1.389s] Installing stanlynavigation_node_original_abd script to /home/user/bunker_ws/install/bunker_core/lib/bunker_core
+[1.389s] 
+[1.389s] Installed /home/user/bunker_ws/build/bunker_core
+[1.389s] running symlink_data
+[1.389s] creating /home/user/bunker_ws/install/bunker_core/share/ament_index
+[1.389s] creating /home/user/bunker_ws/install/bunker_core/share/ament_index/resource_index
+[1.389s] creating /home/user/bunker_ws/install/bunker_core/share/ament_index/resource_index/packages
+[1.389s] error: can't copy '/home/user/bunker_ws/build/bunker_core/resource/bunker_core': doesn't exist or not a regular file
+[1.413s] Invoked command in '/home/user/bunker_ws/build/bunker_core' returned '1': PYTHONPATH=/home/user/bunker_ws/build/bunker_core/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/user/bunker_ws/install/bunker_core/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/user/bunker_ws/build/bunker_core/build --no-deps symlink_data

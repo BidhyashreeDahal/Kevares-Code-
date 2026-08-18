@@ -1,0 +1,25 @@
+[0.681s] Invoking command in '/home/user/bunker_ws/src/yolov_ros': PYTHONPATH=/home/user/bunker_ws/build/yolov_ros/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/user/bunker_ws/install/yolov_ros/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/yolov_ros build --build-base /home/user/bunker_ws/build/yolov_ros/build install --record /home/user/bunker_ws/build/yolov_ros/install.log --install-scripts $base/lib/yolov_ros --single-version-externally-managed install_data
+[0.828s] running egg_info
+[0.837s] writing ../../build/yolov_ros/yolov_ros.egg-info/PKG-INFO
+[0.838s] writing dependency_links to ../../build/yolov_ros/yolov_ros.egg-info/dependency_links.txt
+[0.838s] writing entry points to ../../build/yolov_ros/yolov_ros.egg-info/entry_points.txt
+[0.838s] writing requirements to ../../build/yolov_ros/yolov_ros.egg-info/requires.txt
+[0.838s] writing top-level names to ../../build/yolov_ros/yolov_ros.egg-info/top_level.txt
+[0.980s] reading manifest file '../../build/yolov_ros/yolov_ros.egg-info/SOURCES.txt'
+[0.980s] writing manifest file '../../build/yolov_ros/yolov_ros.egg-info/SOURCES.txt'
+[0.981s] running build
+[0.981s] running build_py
+[0.981s] copying yolov_ros/__init__.py -> /home/user/bunker_ws/build/yolov_ros/build/lib/yolov_ros
+[0.981s] copying yolov_ros/yolov_node.py -> /home/user/bunker_ws/build/yolov_ros/build/lib/yolov_ros
+[0.981s] running install
+[0.984s] running install_lib
+[0.995s] running install_data
+[0.995s] copying resource/yolov_ros -> /home/user/bunker_ws/install/yolov_ros/share/ament_index/resource_index/packages
+[0.995s] copying package.xml -> /home/user/bunker_ws/install/yolov_ros/share/yolov_ros
+[0.995s] running install_egg_info
+[1.004s] removing '/home/user/bunker_ws/install/yolov_ros/lib/python3.10/site-packages/yolov_ros-0.0.0-py3.10.egg-info' (and everything under it)
+[1.004s] Copying ../../build/yolov_ros/yolov_ros.egg-info to /home/user/bunker_ws/install/yolov_ros/lib/python3.10/site-packages/yolov_ros-0.0.0-py3.10.egg-info
+[1.005s] running install_scripts
+[1.086s] Installing yolov_node script to /home/user/bunker_ws/install/yolov_ros/lib/yolov_ros
+[1.086s] writing list of installed files to '/home/user/bunker_ws/build/yolov_ros/install.log'
+[1.101s] Invoked command in '/home/user/bunker_ws/src/yolov_ros' returned '0': PYTHONPATH=/home/user/bunker_ws/build/yolov_ros/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/user/bunker_ws/install/yolov_ros/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/yolov_ros build --build-base /home/user/bunker_ws/build/yolov_ros/build install --record /home/user/bunker_ws/build/yolov_ros/install.log --install-scripts $base/lib/yolov_ros --single-version-externally-managed install_data

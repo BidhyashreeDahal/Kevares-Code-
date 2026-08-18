@@ -1,0 +1,6 @@
+Invoking command in '/home/user/bunker_ws/build/ugv_sdk': /usr/bin/cmake /home/user/bunker_ws/src/ugv_sdk -DCATKIN_INSTALL_INTO_PREFIX_ROOT=0 -DCMAKE_INSTALL_PREFIX=/home/user/bunker_ws/install/ugv_sdk
+Invoked command in '/home/user/bunker_ws/build/ugv_sdk' returned '0': /usr/bin/cmake /home/user/bunker_ws/src/ugv_sdk -DCATKIN_INSTALL_INTO_PREFIX_ROOT=0 -DCMAKE_INSTALL_PREFIX=/home/user/bunker_ws/install/ugv_sdk
+Invoking command in '/home/user/bunker_ws/build/ugv_sdk': /usr/bin/cmake --build /home/user/bunker_ws/build/ugv_sdk -- -j24 -l24
+Invoked command in '/home/user/bunker_ws/build/ugv_sdk' returned '0': /usr/bin/cmake --build /home/user/bunker_ws/build/ugv_sdk -- -j24 -l24
+Invoking command in '/home/user/bunker_ws/build/ugv_sdk': /usr/bin/cmake --install /home/user/bunker_ws/build/ugv_sdk
+Invoked command in '/home/user/bunker_ws/build/ugv_sdk' returned '0': /usr/bin/cmake --install /home/user/bunker_ws/build/ugv_sdk

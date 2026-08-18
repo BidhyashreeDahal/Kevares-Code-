@@ -1,0 +1,75 @@
+[0.133s] Invoking command in '/home/user/bunker_ws/build/ugv_sdk': /usr/bin/cmake /home/user/bunker_ws/src/ugv_sdk -DCATKIN_INSTALL_INTO_PREFIX_ROOT=0 -DCATKIN_SYMLINK_INSTALL=ON -DCMAKE_INSTALL_PREFIX=/home/user/bunker_ws/install/ugv_sdk
+[0.254s] -- The C compiler identification is GNU 11.4.0
+[0.359s] -- The CXX compiler identification is GNU 11.4.0
+[0.365s] -- Detecting C compiler ABI info
+[0.415s] -- Detecting C compiler ABI info - done
+[0.422s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.422s] -- Detecting C compile features
+[0.422s] -- Detecting C compile features - done
+[0.425s] -- Detecting CXX compiler ABI info
+[0.490s] -- Detecting CXX compiler ABI info - done
+[0.496s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.496s] -- Detecting CXX compile features
+[0.497s] -- Detecting CXX compile features - done
+[0.497s] -- Build package with cmake
+[0.497s] -- Setting build type to 'Release' as none was specified.
+[0.497s] -- Tests will not be built
+[0.500s] -- Looking for pthread.h
+[0.555s] -- Looking for pthread.h - found
+[0.556s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[0.608s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[0.609s] -- Found Threads: TRUE  
+[0.610s] -- Project will be installed to /home/user/bunker_ws/install/ugv_sdk with 'make install'
+[0.611s] --  - To install LIB components to /home/user/bunker_ws/install/ugv_sdk/lib
+[0.611s] --  - To install BIN components to /home/user/bunker_ws/install/ugv_sdk/bin
+[0.611s] --  - To install INCLUDE components to /home/user/bunker_ws/install/ugv_sdk/include
+[0.611s] --  - To install CMAKE components to /home/user/bunker_ws/install/ugv_sdk/share/cmake/ugv_sdk
+[0.616s] -- Configuring done
+[0.623s] -- Generating done
+[0.624s] CMake Warning:
+[0.624s]   Manually-specified variables were not used by the project:
+[0.624s] 
+[0.624s]     CATKIN_INSTALL_INTO_PREFIX_ROOT
+[0.624s]     CATKIN_SYMLINK_INSTALL
+[0.624s] 
+[0.624s] 
+[0.625s] -- Build files have been written to: /home/user/bunker_ws/build/ugv_sdk
+[0.628s] Invoked command in '/home/user/bunker_ws/build/ugv_sdk' returned '0': /usr/bin/cmake /home/user/bunker_ws/src/ugv_sdk -DCATKIN_INSTALL_INTO_PREFIX_ROOT=0 -DCATKIN_SYMLINK_INSTALL=ON -DCMAKE_INSTALL_PREFIX=/home/user/bunker_ws/install/ugv_sdk
+[0.628s] Invoking command in '/home/user/bunker_ws/build/ugv_sdk': /usr/bin/cmake --build /home/user/bunker_ws/build/ugv_sdk -- -j24 -l24
+[0.663s] [  3%] [32mBuilding CXX object CMakeFiles/ugv_sdk.dir/src/async_port/async_can.cpp.o[0m
+[0.663s] [ 10%] [32mBuilding CXX object CMakeFiles/ugv_sdk.dir/src/mobile_robot/hunter_robot.cpp.o[0m
+[0.664s] [ 10%] [32mBuilding CXX object CMakeFiles/ugv_sdk.dir/src/mobile_robot/bunker_robot.cpp.o[0m
+[0.664s] [ 14%] [32mBuilding CXX object CMakeFiles/ugv_sdk.dir/src/mobile_robot/ranger_robot.cpp.o[0m
+[0.664s] [ 17%] [32mBuilding C object CMakeFiles/ugv_sdk.dir/src/protocol_v2/agilex_msg_parser_v2.c.o[0m
+[0.664s] [ 21%] [32mBuilding C object CMakeFiles/ugv_sdk.dir/src/protocol_v1/agilex_msg_parser_v1.c.o[0m
+[0.664s] [ 25%] [32mBuilding CXX object CMakeFiles/ugv_sdk.dir/src/async_port/async_serial.cpp.o[0m
+[0.665s] [ 28%] [32mBuilding CXX object CMakeFiles/ugv_sdk.dir/src/utilities/protocol_detector.cpp.o[0m
+[0.665s] [ 32%] [32mBuilding CXX object CMakeFiles/ugv_sdk.dir/src/mobile_robot/scout_robot.cpp.o[0m
+[0.665s] [ 35%] [32mBuilding CXX object CMakeFiles/ugv_sdk.dir/src/mobile_robot/titan_robot.cpp.o[0m
+[0.666s] [ 39%] [32mBuilding CXX object CMakeFiles/ugv_sdk.dir/src/protocol_v2/protocol_v2_parser.cpp.o[0m
+[2.330s] [ 42%] [32m[1mLinking CXX static library lib/libugv_sdk.a[0m
+[2.631s] [ 42%] Built target ugv_sdk
+[2.642s] [ 53%] [32mBuilding CXX object sample/bunker_demo/CMakeFiles/demo_bunker_robot.dir/bunker_robot_demo.cpp.o[0m
+[2.642s] [ 53%] [32mBuilding CXX object sample/hunter_demo/CMakeFiles/demo_hunter_robot.dir/hunter_robot_demo.cpp.o[0m
+[2.642s] [ 53%] [32mBuilding CXX object sample/utils_demo/CMakeFiles/demo_protocol_detector.dir/demo_protocol_detector.cpp.o[0m
+[2.642s] [ 57%] [32mBuilding CXX object sample/utils_demo/CMakeFiles/demo_robot_version.dir/demo_robot_version.cpp.o[0m
+[2.643s] [ 60%] [32mBuilding CXX object sample/tracer_demo/CMakeFiles/demo_tracer_robot.dir/tracer_robot_demo.cpp.o[0m
+[2.644s] [ 64%] [32mBuilding CXX object sample/scout_demo/CMakeFiles/demo_scout_robot.dir/scout_robot_demo.cpp.o[0m
+[2.645s] [ 67%] [32mBuilding CXX object sample/ranger_demo/CMakeFiles/demo_ranger_robot.dir/ranger_robot_demo.cpp.o[0m
+[2.645s] [ 71%] [32mBuilding CXX object sample/scout_demo/CMakeFiles/demo_scout_mini_omni_robot.dir/scout_mini_omni_demo.cpp.o[0m
+[2.841s] [ 75%] [32m[1mLinking CXX executable ../../bin/demo_bunker_robot[0m
+[2.904s] [ 75%] Built target demo_bunker_robot
+[3.276s] [ 78%] [32m[1mLinking CXX executable ../../bin/demo_robot_version[0m
+[3.281s] [ 82%] [32m[1mLinking CXX executable ../../bin/demo_hunter_robot[0m
+[3.309s] [ 85%] [32m[1mLinking CXX executable ../../bin/demo_scout_mini_omni_robot[0m
+[3.321s] [ 89%] [32m[1mLinking CXX executable ../../bin/demo_protocol_detector[0m
+[3.326s] [ 92%] [32m[1mLinking CXX executable ../../bin/demo_scout_robot[0m
+[3.329s] [ 92%] Built target demo_robot_version
+[3.337s] [ 92%] Built target demo_hunter_robot
+[3.374s] [ 92%] Built target demo_scout_mini_omni_robot
+[3.381s] [ 92%] Built target demo_protocol_detector
+[3.382s] [ 92%] Built target demo_scout_robot
+[3.431s] [ 96%] [32m[1mLinking CXX executable ../../bin/demo_tracer_robot[0m
+[3.443s] [100%] [32m[1mLinking CXX executable ../../bin/demo_ranger_robot[0m
+[3.480s] [100%] Built target demo_tracer_robot
+[3.492s] [100%] Built target demo_ranger_robot
