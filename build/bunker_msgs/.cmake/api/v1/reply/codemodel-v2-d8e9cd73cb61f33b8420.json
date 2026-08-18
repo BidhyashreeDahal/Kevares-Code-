@@ -1,0 +1,258 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1,
+						2
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-bfaf12414a67b3ab8485.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						17,
+						18
+					]
+				},
+				{
+					"build" : "bunker_msgs__py",
+					"jsonFile" : "directory-bunker_msgs__py-63ea5d3b5a0a6e7902f8.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/user/bunker_ws/build/bunker_msgs/bunker_msgs__py",
+					"targetIndexes" : 
+					[
+						4
+					]
+				},
+				{
+					"build" : "bunker_msgs__rs",
+					"jsonFile" : "directory-bunker_msgs__rs-4c3cfe9bcdc77d592b78.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/user/bunker_ws/build/bunker_msgs/bunker_msgs__rs",
+					"targetIndexes" : 
+					[
+						16
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0,
+						1,
+						2
+					],
+					"name" : "bunker_msgs",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_build_bunker_msgs_egg::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_build_bunker_msgs_egg-af486c7a080990aa611f.json",
+					"name" : "ament_cmake_python_build_bunker_msgs_egg",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_copy_bunker_msgs::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_copy_bunker_msgs-6d2e50c83946645b5d53.json",
+					"name" : "ament_cmake_python_copy_bunker_msgs",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "bunker_msgs::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-bunker_msgs-eab8ac2642493ebf3f17.json",
+					"name" : "bunker_msgs",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "bunker_msgs__cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-bunker_msgs__cpp-e6e5f67343fcf199b7d2.json",
+					"name" : "bunker_msgs__cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "bunker_msgs__py::@a2291dbc13cf338147af",
+					"jsonFile" : "target-bunker_msgs__py-043242bd0b1419956a57.json",
+					"name" : "bunker_msgs__py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "bunker_msgs__rosidl_generator_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-bunker_msgs__rosidl_generator_c-8ed25d50ffc27834bab4.json",
+					"name" : "bunker_msgs__rosidl_generator_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "bunker_msgs__rosidl_generator_py::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-bunker_msgs__rosidl_generator_py-309030e9ba332b916936.json",
+					"name" : "bunker_msgs__rosidl_generator_py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "bunker_msgs__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-bunker_msgs__rosidl_typesupport_c-df32f30d889eedb9bb5d.json",
+					"name" : "bunker_msgs__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "bunker_msgs__rosidl_typesupport_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-bunker_msgs__rosidl_typesupport_c__pyext-58aebcdc782f223c50ef.json",
+					"name" : "bunker_msgs__rosidl_typesupport_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "bunker_msgs__rosidl_typesupport_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-bunker_msgs__rosidl_typesupport_cpp-5c4f3f33c7c378857076.json",
+					"name" : "bunker_msgs__rosidl_typesupport_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "bunker_msgs__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-bunker_msgs__rosidl_typesupport_fastrtps_c-e7119ec90fc0512b21e8.json",
+					"name" : "bunker_msgs__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "bunker_msgs__rosidl_typesupport_fastrtps_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-bunker_msgs__rosidl_typesupport_fastrtps_c__pyext-6e7b58093bb8b76f08c2.json",
+					"name" : "bunker_msgs__rosidl_typesupport_fastrtps_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "bunker_msgs__rosidl_typesupport_fastrtps_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-bunker_msgs__rosidl_typesupport_fastrtps_cpp-f08aaeeda95225c98e3e.json",
+					"name" : "bunker_msgs__rosidl_typesupport_fastrtps_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "bunker_msgs__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-bunker_msgs__rosidl_typesupport_introspection_c-58f0ea77bc8309b082e5.json",
+					"name" : "bunker_msgs__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "bunker_msgs__rosidl_typesupport_introspection_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-bunker_msgs__rosidl_typesupport_introspection_c__pyext-3875bd07e410fbe606ae.json",
+					"name" : "bunker_msgs__rosidl_typesupport_introspection_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "bunker_msgs__rosidl_typesupport_introspection_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-bunker_msgs__rosidl_typesupport_introspection_cpp-35773e45602a12191d83.json",
+					"name" : "bunker_msgs__rosidl_typesupport_introspection_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "bunker_msgs__rs::@272b0c55762cb3ab2e03",
+					"jsonFile" : "target-bunker_msgs__rs-cc4d8730662aa62e0bf5.json",
+					"name" : "bunker_msgs__rs",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "bunker_msgs_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-bunker_msgs_uninstall-f79b31f2270b799f8619.json",
+					"name" : "bunker_msgs_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-b719fd5e3b137828da0d.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/user/bunker_ws/build/bunker_msgs",
+		"source" : "/home/user/bunker_ws/src/bunker_ros2/bunker_msgs"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

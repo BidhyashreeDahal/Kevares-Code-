@@ -1,0 +1,117 @@
+running egg_info
+writing ../../build/bunker_core/bunker_core.egg-info/PKG-INFO
+writing dependency_links to ../../build/bunker_core/bunker_core.egg-info/dependency_links.txt
+writing entry points to ../../build/bunker_core/bunker_core.egg-info/entry_points.txt
+writing requirements to ../../build/bunker_core/bunker_core.egg-info/requires.txt
+writing top-level names to ../../build/bunker_core/bunker_core.egg-info/top_level.txt
+reading manifest file '../../build/bunker_core/bunker_core.egg-info/SOURCES.txt'
+writing manifest file '../../build/bunker_core/bunker_core.egg-info/SOURCES.txt'
+running build
+running build_py
+copying bunker_core/pose_calculator_node.py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core
+copying bunker_core/path_generator_node_abd.py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core
+copying bunker_core/realsense_left_publisher_node.py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core
+copying bunker_core/gps_logger_node.py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core
+copying bunker_core/gps_cordinates_checker_node.py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core
+copying bunker_core/path_planning_node.py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core
+copying bunker_core/Webhook.py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core
+copying bunker_core/multi_cam_collision_avoidance.py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core
+copying bunker_core/path_generator_node_original.py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core
+copying bunker_core/stanlynavigation_node_original_abd.py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core
+copying bunker_core/can_feedback_node.py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core
+copying bunker_core/gps_subscriber_node.py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core
+copying bunker_core/robot_teleop_node.py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core
+copying bunker_core/discord_zigzag_test_node.py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core
+copying bunker_core/path_generator_node_original (copy).py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core
+copying bunker_core/realsense_top_right_publisher_node.py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core
+copying bunker_core/robot_controller_node.py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core
+copying bunker_core/realsense_rear_left_publisher_node.py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core
+copying bunker_core/realsense_right_publisher_node.py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core
+copying bunker_core/path_generator_node.py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core
+copying bunker_core/www.py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core
+copying bunker_core/dodging_node.py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core
+copying bunker_core/realsense_publisher_node.py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core
+copying bunker_core/Untitled-1.py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core
+copying bunker_core/cargohauling_navigation_node.py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core
+copying bunker_core/stanlynavigation_node_original.py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core
+copying bunker_core/gps_node.py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core
+copying bunker_core/path_perimeter_node.py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core
+copying bunker_core/follow_master_node.py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core
+copying bunker_core/discord_status_test_node.py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core
+copying bunker_core/path_generator_node_realigned.py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core
+copying bunker_core/obstacle_stop_node.py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core
+copying bunker_core/realsense_top_left_publisher_node.py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core
+copying bunker_core/bash_script_node.py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core
+copying bunker_core/stanlynavigation_node_dodging.py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core
+copying bunker_core/realsense_rear_right_publisher_node.py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core
+copying bunker_core/stanlynavigation_node.py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core
+copying bunker_core/stanlynavigation_node (copy).py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core
+copying bunker_core/cargo_path_perimeter_node.py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core
+copying bunker_core/path_perimeter_node_original.py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core
+copying bunker_core/collision_avoidance_node_abd.py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core
+copying bunker_core/__init__.py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core
+copying bunker_core/dogging_pro.py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core
+copying bunker_core/path_generator_node (copy).py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core
+copying bunker_core/realsense_trailer_rear_publisher_node.py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core
+copying bunker_core/IMU_node.py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core
+copying bunker_core/collision_avoidance_node.py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core
+copying bunker_core/discord_zigzag_test_node (copy).py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core
+copying bunker_core/navigation_node.py -> /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core
+running install
+running install_lib
+copying /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core/gps_logger_node.py -> /home/user/bunker_ws/install/bunker_core/lib/python3.10/site-packages/bunker_core
+copying /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core/discord_zigzag_test_node.py -> /home/user/bunker_ws/install/bunker_core/lib/python3.10/site-packages/bunker_core
+copying /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core/discord_status_test_node.py -> /home/user/bunker_ws/install/bunker_core/lib/python3.10/site-packages/bunker_core
+copying /home/user/bunker_ws/build/bunker_core/build/lib/bunker_core/stanlynavigation_node.py -> /home/user/bunker_ws/install/bunker_core/lib/python3.10/site-packages/bunker_core
+byte-compiling /home/user/bunker_ws/install/bunker_core/lib/python3.10/site-packages/bunker_core/gps_logger_node.py to gps_logger_node.cpython-310.pyc
+byte-compiling /home/user/bunker_ws/install/bunker_core/lib/python3.10/site-packages/bunker_core/discord_zigzag_test_node.py to discord_zigzag_test_node.cpython-310.pyc
+byte-compiling /home/user/bunker_ws/install/bunker_core/lib/python3.10/site-packages/bunker_core/discord_status_test_node.py to discord_status_test_node.cpython-310.pyc
+byte-compiling /home/user/bunker_ws/install/bunker_core/lib/python3.10/site-packages/bunker_core/stanlynavigation_node.py to stanlynavigation_node.cpython-310.pyc
+running install_data
+copying resource/bunker_core -> /home/user/bunker_ws/install/bunker_core/share/ament_index/resource_index/packages
+copying package.xml -> /home/user/bunker_ws/install/bunker_core/share/bunker_core
+copying launch/ekf.launch.py -> /home/user/bunker_ws/install/bunker_core/share/bunker_core/launch
+copying launch/start_robot_launch.py -> /home/user/bunker_ws/install/bunker_core/share/bunker_core/launch
+copying launch/cargo_record.launch.py -> /home/user/bunker_ws/install/bunker_core/share/bunker_core/launch
+copying launch/multi_cam_collision.launch.py -> /home/user/bunker_ws/install/bunker_core/share/bunker_core/launch
+copying config/ekf.yaml -> /home/user/bunker_ws/install/bunker_core/share/bunker_core/config
+running install_egg_info
+removing '/home/user/bunker_ws/install/bunker_core/lib/python3.10/site-packages/bunker_core-0.0.0-py3.10.egg-info' (and everything under it)
+Copying ../../build/bunker_core/bunker_core.egg-info to /home/user/bunker_ws/install/bunker_core/lib/python3.10/site-packages/bunker_core-0.0.0-py3.10.egg-info
+running install_scripts
+Installing IMU_node script to /home/user/bunker_ws/install/bunker_core/lib/bunker_core
+Installing can_feedback_node script to /home/user/bunker_ws/install/bunker_core/lib/bunker_core
+Installing cargo_path_perimeter_node script to /home/user/bunker_ws/install/bunker_core/lib/bunker_core
+Installing cargohauling_navigation_node script to /home/user/bunker_ws/install/bunker_core/lib/bunker_core
+Installing collision_avoidance_node script to /home/user/bunker_ws/install/bunker_core/lib/bunker_core
+Installing collision_avoidance_node_abd script to /home/user/bunker_ws/install/bunker_core/lib/bunker_core
+Installing discord_status_test_node script to /home/user/bunker_ws/install/bunker_core/lib/bunker_core
+Installing discord_zigzag_test_node script to /home/user/bunker_ws/install/bunker_core/lib/bunker_core
+Installing dodging_node script to /home/user/bunker_ws/install/bunker_core/lib/bunker_core
+Installing gps_logger_node script to /home/user/bunker_ws/install/bunker_core/lib/bunker_core
+Installing gps_node script to /home/user/bunker_ws/install/bunker_core/lib/bunker_core
+Installing gps_subscriber_node script to /home/user/bunker_ws/install/bunker_core/lib/bunker_core
+Installing multi_cam_collision_avoidance script to /home/user/bunker_ws/install/bunker_core/lib/bunker_core
+Installing navigation_node script to /home/user/bunker_ws/install/bunker_core/lib/bunker_core
+Installing obstacle_stop_node script to /home/user/bunker_ws/install/bunker_core/lib/bunker_core
+Installing path_generator_node script to /home/user/bunker_ws/install/bunker_core/lib/bunker_core
+Installing path_generator_node_abd script to /home/user/bunker_ws/install/bunker_core/lib/bunker_core
+Installing path_generator_node_original script to /home/user/bunker_ws/install/bunker_core/lib/bunker_core
+Installing path_perimeter_node script to /home/user/bunker_ws/install/bunker_core/lib/bunker_core
+Installing path_planning_node script to /home/user/bunker_ws/install/bunker_core/lib/bunker_core
+Installing pose_calculator_node script to /home/user/bunker_ws/install/bunker_core/lib/bunker_core
+Installing realsense_left_publisher_node script to /home/user/bunker_ws/install/bunker_core/lib/bunker_core
+Installing realsense_publisher_node script to /home/user/bunker_ws/install/bunker_core/lib/bunker_core
+Installing realsense_rear_left_publisher_node script to /home/user/bunker_ws/install/bunker_core/lib/bunker_core
+Installing realsense_rear_right_publisher_node script to /home/user/bunker_ws/install/bunker_core/lib/bunker_core
+Installing realsense_right_publisher_node script to /home/user/bunker_ws/install/bunker_core/lib/bunker_core
+Installing realsense_top_left_publisher_node script to /home/user/bunker_ws/install/bunker_core/lib/bunker_core
+Installing realsense_top_right_publisher_node script to /home/user/bunker_ws/install/bunker_core/lib/bunker_core
+Installing realsense_trailer_rear_publisher_node script to /home/user/bunker_ws/install/bunker_core/lib/bunker_core
+Installing robot_controller_node script to /home/user/bunker_ws/install/bunker_core/lib/bunker_core
+Installing robot_teleop_node script to /home/user/bunker_ws/install/bunker_core/lib/bunker_core
+Installing stanlynavigation_node script to /home/user/bunker_ws/install/bunker_core/lib/bunker_core
+Installing stanlynavigation_node_dodging script to /home/user/bunker_ws/install/bunker_core/lib/bunker_core
+Installing stanlynavigation_node_original script to /home/user/bunker_ws/install/bunker_core/lib/bunker_core
+Installing stanlynavigation_node_original_abd script to /home/user/bunker_ws/install/bunker_core/lib/bunker_core
+writing list of installed files to '/home/user/bunker_ws/build/bunker_core/install.log'

@@ -1,0 +1,17 @@
+[0.812s] Invoking command in '/home/user/bunker_ws/build/yolov_ros': PYTHONPATH=/home/user/bunker_ws/build/yolov_ros/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/user/bunker_ws/install/yolov_ros/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/user/bunker_ws/build/yolov_ros/build --no-deps symlink_data
+[1.008s] running develop
+[1.144s] running egg_info
+[1.153s] writing yolov_ros.egg-info/PKG-INFO
+[1.154s] writing dependency_links to yolov_ros.egg-info/dependency_links.txt
+[1.154s] writing entry points to yolov_ros.egg-info/entry_points.txt
+[1.154s] writing requirements to yolov_ros.egg-info/requires.txt
+[1.154s] writing top-level names to yolov_ros.egg-info/top_level.txt
+[1.267s] reading manifest file 'yolov_ros.egg-info/SOURCES.txt'
+[1.268s] writing manifest file 'yolov_ros.egg-info/SOURCES.txt'
+[1.282s] running build_ext
+[1.282s] Creating /home/user/bunker_ws/install/yolov_ros/lib/python3.10/site-packages/yolov-ros.egg-link (link to .)
+[1.282s] Installing yolov_node script to /home/user/bunker_ws/install/yolov_ros/lib/yolov_ros
+[1.282s] 
+[1.282s] Installed /home/user/bunker_ws/build/yolov_ros
+[1.282s] running symlink_data
+[1.303s] Invoked command in '/home/user/bunker_ws/build/yolov_ros' returned '0': PYTHONPATH=/home/user/bunker_ws/build/yolov_ros/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/user/bunker_ws/install/yolov_ros/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/user/bunker_ws/build/yolov_ros/build --no-deps symlink_data
